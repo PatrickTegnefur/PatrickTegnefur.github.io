@@ -1,0 +1,465 @@
+/* ==========================================================================
+   PT Design 2.0 — gemensam stilmall
+   Patrick Tegnefur · Alfred Dalinskolan
+
+   Allt utseende styrs av fyra inställningar på <html>-taggen:
+     data-profil  = "ad" (standard) | "pt-purple"
+     data-theme   = "light" (standard) | "dark"
+     data-stil    = "platt" (standard) | "rutat" | "kontur" | "glas"
+     data-storlek = "normal" (standard) | "stor"   (projektorläge)
+     data-monster = (inget) | "av"   (stänger av mönstret i PT Purple-bannern)
+
+   Ändra en färg här, så ändras den i alla verktyg som länkar till filen.
+   Alla klasser börjar med pt- så att de inte krockar med verktygens egen CSS.
+   ========================================================================== */
+
+
+/* ==========================================================================
+   1. TYPSNITT (ligger lokalt i fonts/, inga anrop till Google)
+   ========================================================================== */
+@font-face { font-family: "Lexend"; font-style: normal; font-weight: 300 600; font-display: swap;
+  src: url("fonts/Lexend-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Lexend"; font-style: normal; font-weight: 300 600; font-display: swap;
+  src: url("fonts/Lexend-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Montserrat"; font-style: normal; font-weight: 600 800; font-display: swap;
+  src: url("fonts/Montserrat-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Montserrat"; font-style: normal; font-weight: 600 800; font-display: swap;
+  src: url("fonts/Montserrat-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+
+/* ==========================================================================
+   2. PALETTEN — samma i alla profiler. Tre steg per färg:
+      -ljus = ytor · (ingen ändelse) = bas: chips, staplar · -djup = text, linjer
+   ========================================================================== */
+:root {
+  --teal-ljus:   #E5F5F5;  --teal:   #66C7C2;  --teal-djup:   #2A726E;
+  --gul-ljus:    #FBF2E0;  --gul:    #FDD785;  --gul-djup:    #9D5E00;
+  --rosa-ljus:   #FBE0EA;  --rosa:   #EC6095;  --rosa-djup:   #C7185A;
+  --bla-ljus:    #E0ECFA;  --bla:    #5B9BE6;  --bla-djup:    #1D68BF;
+  --orange-ljus: #FBECE0;  --orange: #F4A261;  --orange-djup: #B64900;
+  --gron-ljus:   #E6F4E7;  --gron:   #7CC47F;  --gron-djup:   #377A3A;
+  --lila-ljus:   #EAE2F8;  --lila:   #A684E0;  --lila-djup:   #7946D1;
+  --rod-ljus:    #FBE3E0;  --rod:    #E8604F;  --rod-djup:    #C42C1A;
+  --gra-ljus:    #ECEBEF;  --gra:    #8A869A;  --gra-djup:    #4A4757;
+  --black-ljus:  #F4F3F7;  --black:  #3D3A4B;  --black-djup:  #100E28;
+}
+
+
+/* ==========================================================================
+   3. PROFIL AD — ljust tema (standard)
+   ========================================================================== */
+:root {
+  /* Ytor och text */
+  --bg:        #faf8f4;
+  --surface:   #ffffff;
+  --surface2:  #f2efe8;
+  --border:    #e0dace;
+  --text:      #100e28;
+  --muted:     #5d5966;
+
+  /* Knappar och länkar */
+  --accent:     var(--teal-djup);
+  --on-accent:  #ffffff;
+  --accent-ink: var(--teal-djup);
+
+  /* Det eleven ska titta på (markering) */
+  --mark:       var(--rosa-djup);
+
+  /* Banner */
+  --banner:        linear-gradient(120deg, #66C7C2 0%, #FDD785 50%, #EC6095 100%);
+  --banner-text:   #100e28;
+  --banner-line:   linear-gradient(90deg, #66C7C2, #FDD785, #EC6095);
+  --banner-shadow: 0 4px 24px rgba(16,14,40,0.12);
+
+  /* Årskurser: bas, text, yta */
+  --ak7: var(--teal); --ak7-ink: var(--teal-djup); --ak7-soft: var(--teal-ljus);
+  --ak8: var(--gul);  --ak8-ink: var(--gul-djup);  --ak8-soft: var(--gul-ljus);
+  --ak9: var(--rosa); --ak9-ink: var(--rosa-djup); --ak9-soft: var(--rosa-ljus);
+
+  /* Rätt och fel */
+  --correct: var(--gron-djup); --correct-line: var(--gron); --correct-soft: var(--gron-ljus);
+  --wrong:   var(--rod-djup);  --wrong-line:   var(--rod);  --wrong-soft:   var(--rod-ljus);
+
+  /* Figurer */
+  --fig-linje: var(--text);
+  --fig-yta:   var(--teal-ljus);
+  --fig-yta2:  var(--gul-ljus);
+  --fig-mark:  var(--rosa-djup);
+  --fig-text:  var(--text);
+
+  /* Bubblor och glas */
+  --blob-1: var(--teal); --blob-2: var(--gul); --blob-3: var(--rosa);
+  --blob-opacity: 0.30;
+  --glass-bg: rgba(255,255,255,0.62);
+  --glass-border: rgba(255,255,255,0.9);
+  --grid-line: rgba(16,14,40,0.07);
+
+  /* Skuggor */
+  --shadow-color: rgba(16,14,40,0.08);
+  --shadow-sm: 0 2px 8px var(--shadow-color);
+  --shadow-md: 0 6px 24px var(--shadow-color);
+
+  /* Radier och avstånd (8px-grid) */
+  --radius-sm: 8px; --radius-md: 14px; --radius-lg: 20px; --radius-pill: 999px;
+  --space-1: 4px; --space-2: 8px; --space-3: 16px; --space-4: 24px;
+  --space-5: 32px; --space-6: 48px; --space-7: 64px;
+
+  /* Typsnitt */
+  --font-head: "Montserrat", system-ui, sans-serif;
+  --font-body: "Lexend", system-ui, sans-serif;
+  --fw-body: 300;
+  --fw-bold: 500;
+
+  /* Layout */
+  --max: 1100px;
+  --max-text: 720px;
+
+  color-scheme: light;
+}
+
+/* ---------- AD — mörkt tema ---------- */
+:root[data-theme="dark"] {
+  --bg: #272727; --surface: #303030; --surface2: #3b3b3b; --border: #4f4f4f;
+  --text: #E6E5E1; --muted: #a7a6a2;
+  --accent: var(--teal); --on-accent: #1b1b1b; --accent-ink: var(--teal);
+  --mark: #F07FAA;
+  --banner: #212121; --banner-text: #E6E5E1; --banner-shadow: none;
+  --ak7-ink: var(--teal); --ak7-soft: #23393a;
+  --ak8-ink: var(--gul);  --ak8-soft: #3d3524;
+  --ak9-ink: #F07FAA;     --ak9-soft: #3d2731;
+  --correct: #6FD08F; --correct-line: #4ACB78; --correct-soft: #1f3527;
+  --wrong:   #F27A7A; --wrong-line:   #F27A7A; --wrong-soft:   #3d2323;
+  --fig-yta: #23393a; --fig-yta2: #3d3524; --fig-mark: #F07FAA;
+  --blob-opacity: 0.18;
+  --glass-bg: rgba(255,255,255,0.06); --glass-border: rgba(255,255,255,0.13);
+  --grid-line: rgba(255,255,255,0.06);
+  --shadow-color: rgba(0,0,0,0.35);
+  color-scheme: dark;
+}
+
+
+/* ==========================================================================
+   4. PROFIL PT PURPLE
+   ========================================================================== */
+:root[data-profil="pt-purple"] {
+  --bg: #F8F6FC; --surface: #ffffff; --surface2: #F1EDFA; --border: #E2DAF3;
+  --text: #1A1430; --muted: #5E5873;
+  --accent: var(--lila-djup); --on-accent: #ffffff; --accent-ink: var(--lila-djup);
+  --banner: linear-gradient(120deg, #8858D9 0%, #7946D1 55%, #6A3BC0 100%);
+  --banner-text: #ffffff;
+  --banner-line: linear-gradient(90deg, #C9B6F0, #A684E0, #7946D1);
+  /* Bannermönster: isometriska prickar som tonar in från höger */
+  --banner-monster: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='41.57' viewBox='0 0 24 41.57'%3E%3Cg fill='%23ffffff'%3E%3Ccircle cx='0' cy='0' r='1.6'/%3E%3Ccircle cx='24' cy='0' r='1.6'/%3E%3Ccircle cx='12' cy='20.78' r='1.6'/%3E%3Ccircle cx='0' cy='41.57' r='1.6'/%3E%3Ccircle cx='24' cy='41.57' r='1.6'/%3E%3C/g%3E%3C/svg%3E");
+  --banner-monster-styrka: .22;
+  --fig-yta: var(--lila-ljus);
+  --blob-1: var(--lila); --blob-2: #C9B6F0; --blob-3: var(--lila-djup);
+  --shadow-color: rgba(26,20,48,0.08);
+  --grid-line: rgba(26,20,48,0.06);
+}
+:root[data-profil="pt-purple"][data-theme="dark"] {
+  --bg: #1E1A26; --surface: #272231; --surface2: #322B3F; --border: #463D57;
+  --text: #EDE9F5; --muted: #ADA6BD;
+  --accent: var(--lila); --on-accent: #1A1430; --accent-ink: var(--lila);
+  --banner: #17131F; --banner-text: #EDE9F5;
+  --banner-monster: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='41.57' viewBox='0 0 24 41.57'%3E%3Cg fill='%23A684E0'%3E%3Ccircle cx='0' cy='0' r='1.6'/%3E%3Ccircle cx='24' cy='0' r='1.6'/%3E%3Ccircle cx='12' cy='20.78' r='1.6'/%3E%3Ccircle cx='0' cy='41.57' r='1.6'/%3E%3Ccircle cx='24' cy='41.57' r='1.6'/%3E%3C/g%3E%3C/svg%3E");
+  --banner-monster-styrka: .35;
+  --fig-yta: #2E2640;
+  --shadow-color: rgba(0,0,0,0.4);
+  --grid-line: rgba(255,255,255,0.05);
+}
+
+
+/* ==========================================================================
+   5. PROJEKTORLÄGE
+   ========================================================================== */
+:root[data-storlek="stor"] { font-size: 125%; }
+
+
+/* ==========================================================================
+   6. GRUND
+   ========================================================================== */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body.pt {
+  margin: 0; min-height: 100vh;
+  display: flex; flex-direction: column;
+  background: var(--bg); color: var(--text);
+  font-family: var(--font-body); font-weight: var(--fw-body);
+  font-size: 1rem; line-height: 1.6;
+  overflow-x: hidden;
+}
+.pt h1, .pt h2, .pt h3, .pt h4 { font-family: var(--font-head); color: var(--text); line-height: 1.15; margin: 0 0 var(--space-2); }
+.pt h1 { font-size: clamp(1.7rem, 1.2rem + 1.8vw, 2.4rem); font-weight: 800; }
+.pt h2 { font-size: 1.4rem; font-weight: 700; }
+.pt h3 { font-size: 1.1rem; font-weight: 700; }
+.pt h4 { font-size: 1rem; font-weight: 600; }
+.pt p { margin: 0 0 var(--space-3); max-width: 70ch; }
+.pt b, .pt strong { font-weight: var(--fw-bold); }
+.pt a { color: var(--accent-ink); text-underline-offset: 3px; }
+.pt :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+.pt-muted { color: var(--muted); }
+.pt-num { font-variant-numeric: tabular-nums; }
+.pt-dold { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Visa saker bara i en viss profil eller ett visst tema */
+:root:not([data-profil="pt-purple"]) .bara-purple,
+:root[data-profil="pt-purple"] .bara-ad,
+:root[data-theme="dark"] .bara-ljust,
+:root:not([data-theme="dark"]) .bara-morkt { display: none !important; }
+
+
+/* ==========================================================================
+   7. BAKGRUND: bubblor (glas) och rutnät (rutat)
+   ========================================================================== */
+.pt-bubblor { display: none; position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.pt-bubblor span { position: absolute; border-radius: 50%; filter: blur(70px); opacity: var(--blob-opacity); }
+.pt-bubblor span:nth-child(1) { width: 420px; height: 420px; background: var(--blob-1); top: -120px; left: -100px; }
+.pt-bubblor span:nth-child(2) { width: 380px; height: 380px; background: var(--blob-2); top: 30%; right: -140px; }
+.pt-bubblor span:nth-child(3) { width: 460px; height: 460px; background: var(--blob-3); bottom: -180px; left: 20%; }
+:root[data-stil="glas"] .pt-bubblor { display: block; }
+
+:root[data-stil="rutat"] body.pt {
+  background-image: linear-gradient(var(--grid-line) 1px, transparent 1px), linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: 24px 24px; background-position: -1px -1px;
+}
+
+
+/* ==========================================================================
+   8. BANNER (header)
+   ========================================================================== */
+.pt-banner {
+  position: sticky; top: 0; z-index: 100;
+  min-height: 64px;
+  display: flex; align-items: center; gap: var(--space-3); flex-wrap: wrap;
+  padding: var(--space-2) var(--space-4);
+  background: var(--banner); color: var(--banner-text);
+  box-shadow: var(--banner-shadow);
+  isolation: isolate;
+}
+/* Mönster i bannern (bara profiler som sätter --banner-monster, i dag PT Purple).
+   Tonar in från höger så att logga och titel står på ren gradient.
+   Stäng av med <html data-monster="av">. */
+.pt-banner::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background-image: var(--banner-monster, none);
+  opacity: var(--banner-monster-styrka, 0);
+  -webkit-mask-image: linear-gradient(90deg, transparent 18%, #000 72%);
+          mask-image: linear-gradient(90deg, transparent 18%, #000 72%);
+}
+:root[data-monster="av"] .pt-banner::before { display: none; }
+:root[data-theme="dark"] .pt-banner { border-bottom: 3px solid transparent; border-image: var(--banner-line) 1; }
+.pt .pt-banner__logo { display: flex; align-items: center; gap: var(--space-2); color: inherit; text-decoration: none; font: 800 1.05rem var(--font-head); }
+.pt-banner__logo img { display: block; height: 38px; width: auto; }
+.pt-banner__logo img.pt-ikon { height: 34px; border-radius: 8px; }
+.pt-banner__avdelare { width: 1px; align-self: stretch; margin: var(--space-2) 0; background: currentColor; opacity: .3; }
+.pt .pt-banner__titel { margin: 0; font: 700 1.1rem var(--font-head); color: inherit; }
+.pt-banner__knappar { margin-left: auto; display: flex; gap: var(--space-2); }
+.pt-ikonknapp {
+  min-width: 44px; min-height: 44px; display: inline-grid; place-items: center;
+  border: 1.5px solid currentColor; border-radius: var(--radius-sm);
+  background: transparent; color: inherit; cursor: pointer;
+  font: var(--fw-bold) .9rem var(--font-body); opacity: .85;
+}
+.pt-ikonknapp:hover { opacity: 1; }
+.pt-ikonknapp svg { width: 20px; height: 20px; }
+
+
+/* ==========================================================================
+   9. LAYOUT
+   ========================================================================== */
+.pt-main { width: 100%; max-width: var(--max); margin: 0 auto; padding: var(--space-5) var(--space-3) var(--space-6); flex: 1; }
+.pt-main--smal { max-width: var(--max-text); }
+.pt-sidhuvud { margin-bottom: var(--space-4); }
+.pt-sidhuvud p { color: var(--muted); }
+.pt-rutnat { display: grid; gap: var(--space-3); grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+.pt-delad { display: grid; gap: var(--space-3); grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: start; }
+@media (max-width: 760px) { .pt-delad { grid-template-columns: minmax(0, 1fr); } }
+.pt-stapel > * + * { margin-top: var(--space-3); }
+.pt-rad { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; }
+
+
+/* ==========================================================================
+   10. KORT — utseendet följer data-stil
+   ========================================================================== */
+.pt-kort {
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+}
+.pt-kort > :last-child { margin-bottom: 0; }
+/* Färgad topplinje: style="--farg: var(--ak8)" */
+.pt-kort--linje { overflow: hidden; }
+.pt-kort--linje::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 4px; background: var(--farg, var(--accent)); }
+a.pt-kort { display: block; color: inherit; text-decoration: none; transition: transform .2s, box-shadow .2s, border-color .2s; }
+a.pt-kort:hover { border-color: var(--accent); transform: translateY(-2px); }
+.pt-kort__meta { color: var(--muted); font-size: .9rem; }
+
+/* Rutat papper */
+:root[data-stil="rutat"] .pt-kort { border: 0; border-radius: 6px; box-shadow: 0 1px 2px var(--shadow-color), 0 10px 28px var(--shadow-color); }
+/* Tydliga konturer */
+:root[data-stil="kontur"] .pt-kort { border: 2px solid var(--text); border-radius: var(--radius-md); box-shadow: 4px 4px 0 var(--farg, var(--text)); }
+:root[data-stil="kontur"] .pt-kort--linje::before { display: none; }
+/* Glas: bara kort med klassen pt-kort--glas blir glas. Uppgifter förblir solida. */
+:root[data-stil="glas"] .pt-kort { box-shadow: var(--shadow-sm); border-radius: var(--radius-lg); }
+:root[data-stil="glas"] .pt-kort--glas { background: var(--glass-bg); border-color: var(--glass-border); backdrop-filter: blur(18px) saturate(160%); -webkit-backdrop-filter: blur(18px) saturate(160%); }
+@supports not (backdrop-filter: blur(1px)) { :root[data-stil="glas"] .pt-kort--glas { background: var(--surface); } }
+:root[data-storlek="stor"] .pt-kort--glas { background: var(--surface) !important; backdrop-filter: none !important; }
+
+
+/* ==========================================================================
+   11. KNAPPAR
+   ========================================================================== */
+.pt-knapp {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+  min-height: 44px; padding: 10px 22px;
+  border: 1.5px solid transparent; border-radius: var(--radius-sm);
+  background: var(--accent); color: var(--on-accent);
+  font: var(--fw-bold) 1rem/1.2 var(--font-body);
+  cursor: pointer; text-decoration: none;
+  transition: filter .15s, transform .15s;
+}
+.pt-knapp:hover { filter: brightness(1.08); }
+.pt-knapp:active { transform: translateY(1px); }
+.pt-knapp--sekundar { background: var(--surface2); color: var(--accent-ink); border-color: var(--border); }
+.pt-knapp--diskret  { background: transparent; color: var(--text); border-color: var(--border); }
+.pt-knapp--liten    { min-height: 36px; padding: 6px 14px; font-size: .9rem; }
+.pt-knapp[disabled] { opacity: .5; cursor: not-allowed; }
+:root[data-stil="kontur"] .pt-knapp { border: 2px solid var(--text); box-shadow: 3px 3px 0 var(--text); }
+
+/* Fast ordning för övningsknappar: Rätta · Ny uppgift · Ledtråd */
+.pt-knapprad { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-3); }
+
+
+/* ==========================================================================
+   12. PILLAR (filter och val) — styrs med aria-pressed
+   ========================================================================== */
+.pt-pillar { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.pt-pill {
+  display: inline-flex; align-items: center; gap: 7px;
+  min-height: 40px; padding: 6px 16px;
+  border: 1.5px solid var(--border); border-radius: var(--radius-pill);
+  background: var(--surface); color: var(--muted);
+  font: var(--fw-bold) .9rem var(--font-body); cursor: pointer;
+}
+.pt-pill .pt-prick { width: 10px; height: 10px; border-radius: 50%; background: var(--farg, var(--accent)); }
+.pt-pill[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+:root[data-stil="kontur"] .pt-pill { border: 2px solid var(--text); }
+
+
+/* ==========================================================================
+   13. BADGES
+   ========================================================================== */
+.pt-badge {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 2px 10px; border-radius: var(--radius-pill);
+  border: 1.5px solid var(--border); background: var(--surface2); color: var(--muted);
+  font: var(--fw-bold) .78rem/1.6 var(--font-body);
+}
+.pt-badge.ak7 { color: var(--ak7-ink); border-color: var(--ak7); background: var(--ak7-soft); }
+.pt-badge.ak8 { color: var(--ak8-ink); border-color: var(--ak8); background: var(--ak8-soft); }
+.pt-badge.ak9 { color: var(--ak9-ink); border-color: var(--ak9); background: var(--ak9-soft); }
+
+
+/* ==========================================================================
+   14. ÖVNINGAR: svarsfält, feedback, bråk, formler
+   ========================================================================== */
+.pt-etikett { display: block; font-weight: var(--fw-bold); font-size: .9rem; color: var(--muted); margin-bottom: 4px; }
+.pt-svar {
+  width: 5.5em; min-height: 44px; padding: 6px 8px;
+  border: 1.5px solid var(--border); border-radius: var(--radius-sm);
+  background: var(--surface); color: var(--text);
+  font: var(--fw-bold) 1.1rem var(--font-body); text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+:root[data-stil="kontur"] .pt-svar { border: 2px solid var(--text); }
+.pt-svar.ar-ratt { border-color: var(--correct-line); background: var(--correct-soft); }
+.pt-svar.ar-fel  { border-color: var(--wrong-line);   background: var(--wrong-soft); }
+.pt-feedback { min-height: 1.6em; margin-top: var(--space-2); font-weight: var(--fw-bold); display: flex; gap: 6px; align-items: center; }
+.pt-feedback.ar-ratt { color: var(--correct); }
+.pt-feedback.ar-fel  { color: var(--wrong); }
+.pt-feedback.ar-ratt::before { content: "✓"; }
+.pt-feedback.ar-fel::before  { content: "↻"; }
+
+/* Uppställt bråk: <span class="pt-brak"><span>3</span><span>4</span></span> */
+.pt-brak { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; line-height: 1.15; margin: 0 3px; font-variant-numeric: tabular-nums; }
+.pt-brak > :first-child { border-bottom: 2px solid currentColor; padding: 0 6px 2px; }
+.pt-brak > :last-child  { padding: 2px 6px 0; }
+.pt-brak .pt-svar { width: 3.5em; margin: 2px 0; }
+.pt-formel { font-weight: var(--fw-bold); font-size: 1.2rem; text-align: center; background: var(--surface2); border-radius: var(--radius-sm); padding: var(--space-2) var(--space-3); }
+.pt-uttryck { font-size: 1.25rem; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.pt-reglage { width: 100%; accent-color: var(--accent); }
+
+
+/* ==========================================================================
+   15. RUTOR: tips, definition, utmaning — och facit som fälls ut
+   ========================================================================== */
+.pt-ruta { border-radius: var(--radius-md); padding: var(--space-3) var(--space-4); background: var(--surface2); border: 1.5px solid var(--border); }
+.pt-ruta > :last-child { margin-bottom: 0; }
+.pt-ruta__rubrik { font: 700 .85rem var(--font-head); color: var(--muted); margin-bottom: 2px; }
+.pt-ruta--tips       { background: var(--ak7-soft); border-color: var(--ak7); }
+.pt-ruta--tips       .pt-ruta__rubrik { color: var(--ak7-ink); }
+.pt-ruta--definition { background: var(--ak8-soft); border-color: var(--ak8); }
+.pt-ruta--definition .pt-ruta__rubrik { color: var(--ak8-ink); }
+.pt-ruta--utmaning   { background: var(--ak9-soft); border-color: var(--ak9); }
+.pt-ruta--utmaning   .pt-ruta__rubrik { color: var(--ak9-ink); }
+
+.pt-facit { border: 1.5px solid var(--border); border-radius: var(--radius-md); background: var(--surface); }
+.pt-facit > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; padding: 8px var(--space-3); font-weight: var(--fw-bold); }
+.pt-facit > :not(summary) { padding: 0 var(--space-3) var(--space-3); margin: 0; }
+
+
+/* ==========================================================================
+   16. FIGURER (SVG) — bläcklinjer, snäll fyllning, tydliga markörer
+       <svg class="pt-figur"> … <polygon class="fig-yta fig-linje"> …
+   ========================================================================== */
+.pt-figur { display: block; max-width: 100%; height: auto; font-family: var(--font-body); }
+.pt-figur .fig-linje  { stroke: var(--fig-linje); stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; fill: none; }
+.pt-figur .fig-yta    { fill: var(--fig-yta); }
+.pt-figur .fig-yta2   { fill: var(--fig-yta2); }
+.pt-figur .fig-hjalp  { stroke: var(--fig-linje); stroke-width: 1.5; stroke-dasharray: 6 5; fill: none; }
+.pt-figur .fig-mark   { stroke: var(--fig-mark); stroke-width: 2.5; stroke-dasharray: 7 5; fill: none; }
+.pt-figur .fig-punkt  { fill: var(--fig-mark); }
+.pt-figur .fig-vinkel { stroke: var(--fig-linje); stroke-width: 1.5; fill: none; }
+.pt-figur text        { fill: var(--fig-text); font-size: 16px; font-weight: var(--fw-body); }
+.pt-figur text.fig-mark-text { fill: var(--fig-mark); font-weight: var(--fw-bold); }
+.pt-figur text.fig-namn { fill: var(--muted); font-size: 15px; }
+.pt-figurruta { display: grid; place-items: center; padding: var(--space-3); border-radius: var(--radius-sm); background: var(--bg); }
+
+
+/* ==========================================================================
+   17. DIAGRAM — platta färger, aldrig gradient
+   ========================================================================== */
+.pt-staplar { display: flex; align-items: flex-end; gap: var(--space-3); height: 200px; border-bottom: 2px solid var(--text); padding: 0 var(--space-2); }
+.pt-staplar > div { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 4px; font-weight: var(--fw-bold); }
+.pt-staplar i { display: block; width: 100%; max-width: 56px; height: var(--varde, 0%); background: var(--farg, var(--teal)); border-radius: 6px 6px 0 0; }
+.pt-staplar-etiketter { display: flex; gap: var(--space-3); padding: 6px var(--space-2) 0; }
+.pt-staplar-etiketter span { flex: 1; text-align: center; color: var(--muted); font-size: .85rem; }
+
+
+/* ==========================================================================
+   18. FRAMSTEG OCH SIDFOT
+   ========================================================================== */
+.pt-framsteg { height: 8px; border-radius: var(--radius-pill); background: var(--surface2); overflow: hidden; }
+.pt-framsteg > span { display: block; height: 100%; width: var(--varde, 0%); background: var(--accent); border-radius: inherit; }
+.pt-sidfot { display: flex; align-items: center; justify-content: center; gap: var(--space-2); color: var(--muted); font-size: .85rem; padding: var(--space-4) var(--space-3); }
+.pt-sidfot img { width: 20px; height: 20px; border-radius: 5px; }
+
+
+/* ==========================================================================
+   19. RÖRELSE OCH UTSKRIFT
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  .pt *, .pt *::before, .pt *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}
+@media print {
+  .pt-banner, .pt-bubblor, .pt-sidfot, .pt-knapprad, .pt-ej-utskrift { display: none !important; }
+  body.pt { background: #fff !important; color: #000; }
+  .pt-kort { box-shadow: none !important; border: 1px solid #999 !important; break-inside: avoid; }
+  .pt-ruta { background: #fff !important; }
+}
