@@ -1,6 +1,8 @@
 # Brand & designguide: PT Design 2.0
 > Levande dokument för Patrick Tegnefurs undervisningsmaterial (PPTools och Matematikportalen)
-> Senast uppdaterad: 2026-12-20 (kväll) · Ersätter "PT Ljus" från 2026-09-08
+> Senast uppdaterad: 2026-12-22 (kväll) · Ersätter "PT Ljus" från 2026-09-08
+>
+> **Ändrat 2026-12-22:** sval grå bakgrund i stället för gulvit, bläck i stället för teal på knappar i AD, kort med både kant och skugga, ytstilen `rutat` borttagen.
 
 ---
 
@@ -38,17 +40,20 @@ Skolprofilens tre färger: teal, gul och rosa.
 ### 2.2 Grundfärger (PT Ljus)
 
 ```css
---bg:         #faf8f4;  /* Varmvit sidbakgrund */
+--bg:         #EFEFF3;  /* Sval ljusgrå sidbakgrund */
 --surface:    #ffffff;  /* Kort, moduler */
---surface2:   #f2efe8;  /* Sekundär yta, formelrutor, hover */
---border:     #e0dace;  /* Kanter, avgränsare */
+--surface2:   #F4F4F7;  /* Sekundär yta, formelrutor, hover */
+--border:     #CAC9D4;  /* Fält, knappar, avdelare */
+--kant:       #9B99A9;  /* Kortens kant, tydligare än --border */
 
 --text:       #100e28;  /* Primärtext (bläck) */
 --muted:      #5d5966;  /* Sekundärtext, etiketter */
 
---accent:     #2A726E;  /* Knappar, länkar, aktiva val (djup teal) */
+--accent:     #3D3A4B;  /* Knappar, länkar, aktiva val (bläck) */
 --on-accent:  #ffffff;  /* Text på --accent */
 ```
+
+Knapparna är bläck för att bannern ska bära skolans färger och för att teal bara ska betyda åk 7. Den gulvita bakgrunden (`#faf8f4`) och teal som knappfärg utgick 2026-12-22.
 
 Den tidigare blå accenten (`#306BF0`) och lavendelbakgrunden (`#f6f4ff`) utgår. Blått finns kvar i paletten för information och länkar i längre texter.
 
@@ -58,11 +63,11 @@ Varje färg finns i tre steg:
 
 - **Ljus** för stora ytor och rutor (tips, definitioner) med mörk text på.
 - **Bas** för chips, staplar, prickar och detaljer.
-- **Djup** för text, linjer och tunna streck. Djup klarar 4.5:1 mot vit, varmvit och färgens egen ljusa yta.
+- **Djup** för text, linjer och tunna streck. Djup klarar 4.5:1 mot vit, sidbakgrunden och färgens egen ljusa yta.
 
 | Färg | Ljus | Bas | Djup | Betydelse |
 |---|---|---|---|---|
-| Teal (skolan) | `#E5F5F5` | `#66C7C2` | `#2A726E` | Åk 7, knappar, tips |
+| Teal (skolan) | `#E5F5F5` | `#66C7C2` | `#2A726E` | Åk 7, tips |
 | Gul (skolan) | `#FBF2E0` | `#FDD785` | `#9D5E00` | Åk 8, definitioner |
 | Rosa (skolan) | `#FBE0EA` | `#EC6095` | `#C7185A` | Åk 9, det viktiga, utmaningar |
 | Blå | `#E0ECFA` | `#5B9BE6` | `#1D68BF` | Information, länkar i text |
@@ -71,7 +76,7 @@ Varje färg finns i tre steg:
 | Lila | `#EAE2F8` | `#A684E0` | `#7946D1` | Fördjupning, extra kategori |
 | Röd | `#FBE3E0` | `#E8604F` | `#C42C1A` | **Endast** fel svar och fel |
 | Grå | `#ECEBEF` | `#8A869A` | `#4A4757` | Neutralt, inaktivt, övrigt |
-| Bläck | `#F4F3F7` | `#3D3A4B` | `#100E28` | Text och mörka ytor |
+| Bläck | `#F4F3F7` | `#3D3A4B` | `#100E28` | Text, mörka ytor och knappar i AD (bas) |
 
 **Regler för paletten**
 - Gul har aldrig vit text. På gul bas används bläck (`#100e28`).
@@ -99,7 +104,7 @@ Mörkt tema slås på med `data-theme="dark"` på `<html>` och sparas i `localSt
 ```css
 --bg: #272727;  --surface: #303030;  --surface2: #3b3b3b;  --border: #4f4f4f;
 --text: #E6E5E1;  --muted: #a7a6a2;
---accent: #66C7C2;  --on-accent: #1b1b1b;
+--accent: #E6E5E1;  --on-accent: #1b1b1b;
 --hd-bg: #212121;  --hd-text: #D7D6D3;   /* + 3px gradientlinje under bannern */
 ```
 
@@ -115,8 +120,8 @@ Samma grundstil, två ansikten. Profilen väljs med `data-profil` på `<html>`.
 | Banner, ljust | Skolprofilens gradient, mörk text | Lila ton-i-ton `#8858D9 → #7946D1 → #6A3BC0`, vit text |
 | Banner, mörkt | `#212121` + gradientlinje | `#17131F` + lila linje |
 | Mönster i bannern | Inget (gradienten räcker) | Isometriska prickar som tonar in från höger: vita (22 %) i ljust, lila `#A684E0` (35 %) i mörkt. Stängs av med `data-monster="av"` |
-| Bakgrund | `#faf8f4` / mörkt `#272727` | `#F8F6FC` / mörkt `#1E1A26` |
-| Knappar | Djup teal `#2A726E` / mörkt `#66C7C2` | Djup lila `#7946D1` / mörkt `#A684E0` |
+| Bakgrund | `#EFEFF3` / mörkt `#272727` | `#F0ECF9` / mörkt `#1E1A26` |
+| Knappar | Bläck `#3D3A4B` / mörkt `#E6E5E1` | Djup lila `#7946D1` / mörkt `#A684E0` |
 | Logga i bannern | Skolans logga: svart i ljust, negativ i mörkt | PT-loggan i lila |
 | Upphovsman | PT-logga + "Skapad av Patrick Tegnefur" i sidfoten | Namnet i bannern |
 
@@ -126,8 +131,7 @@ Båda profilerna har ljust och mörkt tema. Typsnitt, palett, figurstil och komp
 
 Väljs med `data-stil` på `<html>`:
 
-- **`platt`** (standard): tunna kanter, inga skuggor eller bubblor. Lugnast.
-- **`rutat`**: svagt rutnät som i ett mattehäfte, kort som papper med mjuk skugga.
+- **`platt`** (standard): tydlig kant och mjuk skugga på korten, inga bubblor. Lugnast.
 - **`kontur`**: bläckkanter och kort, skarp skugga, samma språk som figurerna.
 - **`glas`**: färgbubblor i bakgrunden och glasade kort, men **bara** på kort med klassen `pt-kort--glas` (navigation, verktygsbank). Uppgifter och text är alltid solida. Projektorläget stänger av glaset.
 
@@ -222,14 +226,14 @@ Avstånd följer 8px-grid: `4 / 8 / 16 / 24 / 32 / 48 / 64 / 96px`.
 - Text och ikoner är `#100e28` i ljust tema.
 
 ### 6.2 Kort
-- `--surface`, 1.5px kant i `--border`, radie `--radius-lg`, skugga `--shadow-sm`.
+- `--surface`, 1.5px kant i `--kant`, radie `--radius-md`, skugga `--shadow-kort`.
 - Topstripe på 4px i årskursens **bas**-färg. Aldrig gradient.
 - Hover på klickbara kort: höj 3px och byt kantfärg till `--accent`.
 - Glaskort (verktygsbanken): `rgba(255,255,255,0.62)` + `backdrop-filter: blur(18px)`.
 
 ### 6.3 Knappar
-- **Primär:** `--accent` (djup teal) med vit text, radie 8px, minst 44px hög.
-- **Sekundär:** `--surface2` med teal text och kant.
+- **Primär:** `--accent` (bläck i AD, lila i PT Purple) med vit text, radie 8px, minst 44px hög.
+- **Sekundär:** `--surface2` med text i `--accent-ink` och kant.
 - **Diskret:** genomskinlig med kant.
 - Högst en primärknapp per vy.
 

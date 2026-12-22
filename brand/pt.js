@@ -7,7 +7,7 @@
      <button class="pt-ikonknapp" data-pt-tema></button>      ljust / mörkt
      <button class="pt-ikonknapp" data-pt-storlek></button>   projektorläge
 
-   Profil (ad / pt-purple) och stil (platt / rutat / kontur / glas)
+   Profil (ad / pt-purple) och stil (platt / kontur / glas)
    bestämmer du själv i <html>-taggen på varje sida.
    ========================================================================== */
 (function () {

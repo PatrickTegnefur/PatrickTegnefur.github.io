@@ -5,7 +5,7 @@
    Allt utseende styrs av fyra inställningar på <html>-taggen:
      data-profil  = "ad" (standard) | "pt-purple"
      data-theme   = "light" (standard) | "dark"
-     data-stil    = "platt" (standard) | "rutat" | "kontur" | "glas"
+     data-stil    = "platt" (standard) | "kontur" | "glas"
      data-storlek = "normal" (standard) | "stor"   (projektorläge)
      data-monster = (inget) | "av"   (stänger av mönstret i PT Purple-bannern)
 
@@ -54,17 +54,18 @@
    ========================================================================== */
 :root {
   /* Ytor och text */
-  --bg:        #faf8f4;
+  --bg:        #EFEFF3;
   --surface:   #ffffff;
-  --surface2:  #f2efe8;
-  --border:    #e0dace;
+  --surface2:  #F4F4F7;
+  --border:    #CAC9D4;   /* fält, knappar, avdelare */
+  --kant:      #9B99A9;   /* kortens kant, tydligare än --border */
   --text:      #100e28;
   --muted:     #5d5966;
 
   /* Knappar och länkar */
-  --accent:     var(--teal-djup);
+  --accent:     var(--black);
   --on-accent:  #ffffff;
-  --accent-ink: var(--teal-djup);
+  --accent-ink: var(--black);
 
   /* Det eleven ska titta på (markering) */
   --mark:       var(--rosa-djup);
@@ -96,12 +97,12 @@
   --blob-opacity: 0.30;
   --glass-bg: rgba(255,255,255,0.62);
   --glass-border: rgba(255,255,255,0.9);
-  --grid-line: rgba(16,14,40,0.07);
 
   /* Skuggor */
   --shadow-color: rgba(16,14,40,0.08);
   --shadow-sm: 0 2px 8px var(--shadow-color);
   --shadow-md: 0 6px 24px var(--shadow-color);
+  --shadow-kort: 0 1px 2px rgba(16,14,40,0.16), 0 8px 24px rgba(16,14,40,0.14);
 
   /* Radier och avstånd (8px-grid) */
   --radius-sm: 8px; --radius-md: 14px; --radius-lg: 20px; --radius-pill: 999px;
@@ -123,9 +124,9 @@
 
 /* ---------- AD — mörkt tema ---------- */
 :root[data-theme="dark"] {
-  --bg: #272727; --surface: #303030; --surface2: #3b3b3b; --border: #4f4f4f;
+  --bg: #272727; --surface: #303030; --surface2: #3b3b3b; --border: #4f4f4f; --kant: #7D7A88;
   --text: #E6E5E1; --muted: #a7a6a2;
-  --accent: var(--teal); --on-accent: #1b1b1b; --accent-ink: var(--teal);
+  --accent: #E6E5E1; --on-accent: #1b1b1b; --accent-ink: #E6E5E1;
   --mark: #F07FAA;
   --banner: #212121; --banner-text: #E6E5E1; --banner-shadow: none;
   --ak7-ink: var(--teal); --ak7-soft: #23393a;
@@ -136,7 +137,6 @@
   --fig-yta: #23393a; --fig-yta2: #3d3524; --fig-mark: #F07FAA;
   --blob-opacity: 0.18;
   --glass-bg: rgba(255,255,255,0.06); --glass-border: rgba(255,255,255,0.13);
-  --grid-line: rgba(255,255,255,0.06);
   --shadow-color: rgba(0,0,0,0.35);
   color-scheme: dark;
 }
@@ -146,7 +146,7 @@
    4. PROFIL PT PURPLE
    ========================================================================== */
 :root[data-profil="pt-purple"] {
-  --bg: #F8F6FC; --surface: #ffffff; --surface2: #F1EDFA; --border: #E2DAF3;
+  --bg: #F0ECF9; --surface: #ffffff; --surface2: #EFE9FB; --border: #CFC3EA; --kant: #A796CC;
   --text: #1A1430; --muted: #5E5873;
   --accent: var(--lila-djup); --on-accent: #ffffff; --accent-ink: var(--lila-djup);
   --banner: linear-gradient(120deg, #8858D9 0%, #7946D1 55%, #6A3BC0 100%);
@@ -158,10 +158,9 @@
   --fig-yta: var(--lila-ljus);
   --blob-1: var(--lila); --blob-2: #C9B6F0; --blob-3: var(--lila-djup);
   --shadow-color: rgba(26,20,48,0.08);
-  --grid-line: rgba(26,20,48,0.06);
 }
 :root[data-profil="pt-purple"][data-theme="dark"] {
-  --bg: #1E1A26; --surface: #272231; --surface2: #322B3F; --border: #463D57;
+  --bg: #1E1A26; --surface: #272231; --surface2: #322B3F; --border: #463D57; --kant: #7A6E93;
   --text: #EDE9F5; --muted: #ADA6BD;
   --accent: var(--lila); --on-accent: #1A1430; --accent-ink: var(--lila);
   --banner: #17131F; --banner-text: #EDE9F5;
@@ -169,7 +168,6 @@
   --banner-monster-styrka: .35;
   --fig-yta: #2E2640;
   --shadow-color: rgba(0,0,0,0.4);
-  --grid-line: rgba(255,255,255,0.05);
 }
 
 
@@ -213,7 +211,7 @@ body.pt {
 
 
 /* ==========================================================================
-   7. BAKGRUND: bubblor (glas) och rutnät (rutat)
+   7. BAKGRUND: bubblor (glas)
    ========================================================================== */
 .pt-bubblor { display: none; position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
 .pt-bubblor span { position: absolute; border-radius: 50%; filter: blur(70px); opacity: var(--blob-opacity); }
@@ -221,11 +219,6 @@ body.pt {
 .pt-bubblor span:nth-child(2) { width: 380px; height: 380px; background: var(--blob-2); top: 30%; right: -140px; }
 .pt-bubblor span:nth-child(3) { width: 460px; height: 460px; background: var(--blob-3); bottom: -180px; left: 20%; }
 :root[data-stil="glas"] .pt-bubblor { display: block; }
-
-:root[data-stil="rutat"] body.pt {
-  background-image: linear-gradient(var(--grid-line) 1px, transparent 1px), linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
-  background-size: 24px 24px; background-position: -1px -1px;
-}
 
 
 /* ==========================================================================
@@ -288,9 +281,10 @@ body.pt {
 .pt-kort {
   position: relative;
   background: var(--surface);
-  border: 1px solid var(--border);
+  border: 1.5px solid var(--kant);
   border-radius: var(--radius-md);
   padding: var(--space-4);
+  box-shadow: var(--shadow-kort);
 }
 .pt-kort > :last-child { margin-bottom: 0; }
 /* Färgad topplinje: style="--farg: var(--ak8)" */
@@ -300,13 +294,11 @@ a.pt-kort { display: block; color: inherit; text-decoration: none; transition: t
 a.pt-kort:hover { border-color: var(--accent); transform: translateY(-2px); }
 .pt-kort__meta { color: var(--muted); font-size: .9rem; }
 
-/* Rutat papper */
-:root[data-stil="rutat"] .pt-kort { border: 0; border-radius: 6px; box-shadow: 0 1px 2px var(--shadow-color), 0 10px 28px var(--shadow-color); }
 /* Tydliga konturer */
 :root[data-stil="kontur"] .pt-kort { border: 2px solid var(--text); border-radius: var(--radius-md); box-shadow: 4px 4px 0 var(--farg, var(--text)); }
 :root[data-stil="kontur"] .pt-kort--linje::before { display: none; }
 /* Glas: bara kort med klassen pt-kort--glas blir glas. Uppgifter förblir solida. */
-:root[data-stil="glas"] .pt-kort { box-shadow: var(--shadow-sm); border-radius: var(--radius-lg); }
+:root[data-stil="glas"] .pt-kort { border-radius: var(--radius-lg); }
 :root[data-stil="glas"] .pt-kort--glas { background: var(--glass-bg); border-color: var(--glass-border); backdrop-filter: blur(18px) saturate(160%); -webkit-backdrop-filter: blur(18px) saturate(160%); }
 @supports not (backdrop-filter: blur(1px)) { :root[data-stil="glas"] .pt-kort--glas { background: var(--surface); } }
 :root[data-storlek="stor"] .pt-kort--glas { background: var(--surface) !important; backdrop-filter: none !important; }
@@ -429,7 +421,7 @@ a.pt-kort:hover { border-color: var(--accent); transform: translateY(-2px); }
 .pt-figur text        { fill: var(--fig-text); font-size: 16px; font-weight: var(--fw-body); }
 .pt-figur text.fig-mark-text { fill: var(--fig-mark); font-weight: var(--fw-bold); }
 .pt-figur text.fig-namn { fill: var(--muted); font-size: 15px; }
-.pt-figurruta { display: grid; place-items: center; padding: var(--space-3); border-radius: var(--radius-sm); background: var(--bg); }
+.pt-figurruta { display: grid; place-items: center; padding: var(--space-3); border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface); }
 
 
 /* ==========================================================================
