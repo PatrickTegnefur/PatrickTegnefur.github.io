@@ -1,6 +1,8 @@
 # Brand & designguide: PT Design 2.0
 > Levande dokument för Patrick Tegnefurs undervisningsmaterial (PPTools och Matematikportalen)
-> Senast uppdaterad: 2026-12-22 (kväll) · Ersätter "PT Ljus" från 2026-09-08
+> Senast uppdaterad: 2026-12-25 · Ersätter "PT Ljus" från 2026-09-08
+>
+> **Ändrat 2026-12-25:** PT-loggan är hemknapp i bannern, skolans fågel byter tema i profilen AD, skolans logga står i sidfoten, temabytet är animerat som bläck och knappar fjädrar (avsnitt 6.1 och 6.10).
 >
 > **Ändrat 2026-12-22:** sval grå bakgrund i stället för gulvit, bläck i stället för teal på knappar i AD, kort med både kant och skugga, ytstilen `rutat` borttagen.
 
@@ -122,8 +124,9 @@ Samma grundstil, två ansikten. Profilen väljs med `data-profil` på `<html>`.
 | Mönster i bannern | Inget (gradienten räcker) | Isometriska prickar som tonar in från höger: vita (22 %) i ljust, lila `#A684E0` (35 %) i mörkt. Stängs av med `data-monster="av"` |
 | Bakgrund | `#EFEFF3` / mörkt `#272727` | `#F0ECF9` / mörkt `#1E1A26` |
 | Knappar | Bläck `#3D3A4B` / mörkt `#E6E5E1` | Djup lila `#7946D1` / mörkt `#A684E0` |
-| Logga i bannern | Skolans logga: svart i ljust, negativ i mörkt | PT-loggan i lila |
-| Upphovsman | PT-logga + "Skapad av Patrick Tegnefur" i sidfoten | Namnet i bannern |
+| Logga i bannern (hemknapp) | PT-loggan, bara cirkeln med TP, i bannerns textfärg | PT-loggan i lila + "PT Verktyg" |
+| Temaknapp | Skolans fågel: bläck i ljust, skolans färger i mörkt | Måne och sol |
+| Sidfot | "Skapad av Patrick Tegnefur" + skolans logga | Namnet i bannern |
 
 Båda profilerna har ljust och mörkt tema. Typsnitt, palett, figurstil och komponenter är desamma.
 
@@ -222,7 +225,9 @@ Avstånd följer 8px-grid: `4 / 8 / 16 / 24 / 32 / 48 / 64 / 96px`.
 ### 6.1 Banner (header)
 - Gradient som bakgrund i ljust tema, `#212121` med 3px gradientlinje i mörkt.
 - Höjd minst 64px, `position: sticky`.
-- Innehåll: logotyp och namn, en tunn avdelare, sidans titel, och till höger knappar för tema och projektorläge.
+- Innehåll: PT-loggan som hemknapp, en tunn avdelare, sidans titel, och till höger knappar för projektorläge och tema.
+- Verktygen är Patricks och skolan är sammanhanget. Därför står PT-loggan i bannern och skolans logga i sidfoten.
+- Fågeln är temaknapp i profilen AD. Ett litet märke med måne eller sol visar vad den gör. `pt.js` ritar fågeln i `<button class="pt-ikonknapp" data-pt-tema>`, men bara inne i `pt-banner`.
 - Text och ikoner är `#100e28` i ljust tema.
 
 ### 6.2 Kort
@@ -268,6 +273,11 @@ Rubriken i rutan skrivs i Montserrat 700, 13px, i rutans djupa färg.
 
 ### 6.9 Ambient-bubblor
 Tre suddiga cirklar i teal, gul och rosa (`filter: blur(70px)`, opacitet 0.34 i ljust tema och 0.22 i mörkt) bakom innehållet.
+
+### 6.10 Rörelse
+- Temabytet växer ut från temaknappen. Bläck och stänk kommer lika ofta, skolans färger ungefär var tionde gång (bara i AD).
+- Knappar och pillar fjädrar när man trycker (`--studs`). Rörelser är korta och får aldrig flytta innehållet runt omkring.
+- Allt stängs av under `prefers-reduced-motion: reduce`. En sida kan stänga av temabytet med `data-temabyte="av"` på `<html>`.
 
 ---
 
@@ -325,7 +335,7 @@ Gemensamma filer ligger i roten av `patricktegnefur.github.io`, i mappen `brand/
 ├── pt.css          ← alla tokens och komponenter
 ├── pt.js           ← tema, projektorläge, sparade val
 ├── fonts/          ← Montserrat och Lexend (woff2)
-└── logos/          ← ad-logo-*.png, ad-fagel.png, pt-logo-bla.png, pt-logo-lila.png
+└── logos/          ← pt-logo.svg, pt-ikon-*.png (appikoner), ad-logo-*.png, ad-fagel.png, pt-logo-bla.png, pt-logo-lila.png
 ```
 
 Länka med full adress, `https://patricktegnefur.github.io/brand/pt.css`, så fungerar verktygen även när filen öppnas direkt från datorn.
@@ -334,6 +344,7 @@ Standardrader i varje sidas `<head>`:
 
 ```html
 <link rel="icon" href="https://patricktegnefur.github.io/brand/pt_logo.ico">
+<link rel="apple-touch-icon" href="https://patricktegnefur.github.io/brand/logos/pt-ikon-180.png">
 <link rel="stylesheet" href="https://patricktegnefur.github.io/brand/pt.css">
 <script src="https://patricktegnefur.github.io/brand/pt.js" defer></script>
 ```
@@ -402,6 +413,7 @@ Verktygets egen CSS använder variablerna (`var(--accent)`, `var(--ak8)` osv.) i
 
 - [ ] Länkar `pt.css`, `pt.js` och flikikonen från `https://patricktegnefur.github.io/brand/`
 - [ ] `data-profil` och `data-stil` satta på `<html>`, `class="pt"` på `<body>`
+- [ ] PT-loggan är hemknapp i bannern och skolans logga står i sidfoten (AD)
 - [ ] Bannern har gradient och **mörk** text i ljust tema
 - [ ] Gradienten används bara i bannern, inte i staplar, knappar eller kort
 - [ ] Montserrat för rubriker, Lexend 300 för brödtext (500 för fetstil)
