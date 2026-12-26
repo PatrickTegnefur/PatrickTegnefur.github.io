@@ -45,7 +45,7 @@ const GRUPPER = [
     { namn: 'Tallinje', kort: 'Negativa tal på tallinjen', repo: 'PPTools', mapp: 'numberline/addsub/' },
     { namn: 'Laddade kulor, plus och minus', kort: 'Negativa tal med laddningsmodellen', repo: 'PPTools', mapp: 'laddningsmodell/additionsubtraktion/' },
     { namn: 'Laddade kulor, gånger', kort: 'Multiplikation med negativa tal', repo: 'PPTools', mapp: 'laddningsmodell/multiplikationdivision/' },
-    { namn: 'Positionssystemet', kort: 'Trippmätare', repo: 'PPTools', mapp: 'odometer/' },
+    { namn: 'Trippmätaren', kort: 'Gånger och delat med 10, 100 och 1 000', repo: 'lararverktyg', mapp: 'trippmatare/' },
     { namn: 'Multiplikationsruta', kort: 'Träna gångertabellen', repo: 'PPTools', mapp: 'multiply/' },
     { namn: 'Räkneregler', kort: 'Prioritering, bråk och negativa tal', repo: 'Prioriteringsregler' }
   ] },
@@ -79,6 +79,7 @@ const ALDRE = [
   { namn: 'Namnplockare', repo: 'PPTools', mapp: 'randname/', ersatt: 'Namnplockare i Lärarverktyg' },
   { namn: 'Klassrumsplacering', repo: 'PPTools', mapp: 'randname/seatingplan/', ersatt: 'Placering i Lärarverktyg' },
   { namn: 'Miniräknare', repo: 'PPTools', mapp: 'calculator/', ersatt: 'Miniräknare i Lärarverktyg' },
+  { namn: 'Positionssystemet', repo: 'PPTools', mapp: 'odometer/', ersatt: 'Trippmätaren i Lärarverktyg' },
   { namn: 'AD-wall', repo: 'PPTools', mapp: 'korsord/', ersatt: 'begreppAD' },
   { namn: 'Korsordsbyggaren', repo: 'AD_Korsord', ersatt: 'begreppAD' },
   { namn: 'Flashcards', repo: 'PPTools', mapp: 'flashcards/', ersatt: 'Flashcards i PT_FLashcards' },
