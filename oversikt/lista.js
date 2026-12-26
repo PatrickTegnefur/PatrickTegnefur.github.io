@@ -25,7 +25,7 @@ const GRUPPER = [
     { namn: 'Klasslistor', kort: 'Lägg in klassen en gång', repo: 'lararverktyg', mapp: 'klasser/' },
     { namn: 'Placering', kort: 'Sal, regler, närvaro och utskrift', repo: 'lararverktyg', mapp: 'placering/' },
     { namn: 'Namnplockare', kort: 'Dra en slumpmässig elev', repo: 'lararverktyg', mapp: 'namn/' },
-    { namn: 'Klasstimer', kort: 'Visuell nedräkning', repo: 'PPTools', mapp: 'timetimer/' },
+    { namn: 'Klasstimer', kort: 'En tid eller flera delar, i litet fönster', repo: 'lararverktyg', mapp: 'klasstimer/' },
     { namn: 'Tärning', kort: 'Tärning i 3D', repo: 'PPTools', mapp: 'dice/' },
     { namn: 'Miniräknare', kort: 'Stor för tavlan', repo: 'lararverktyg', mapp: 'miniraknare/' }
   ] },
@@ -80,6 +80,7 @@ const ALDRE = [
   { namn: 'Klassrumsplacering', repo: 'PPTools', mapp: 'randname/seatingplan/', ersatt: 'Placering i Lärarverktyg' },
   { namn: 'Miniräknare', repo: 'PPTools', mapp: 'calculator/', ersatt: 'Miniräknare i Lärarverktyg' },
   { namn: 'Positionssystemet', repo: 'PPTools', mapp: 'odometer/', ersatt: 'Trippmätaren i Lärarverktyg' },
+  { namn: 'Klasstimer', repo: 'PPTools', mapp: 'timetimer/', ersatt: 'Klasstimer i Lärarverktyg' },
   { namn: 'AD-wall', repo: 'PPTools', mapp: 'korsord/', ersatt: 'begreppAD' },
   { namn: 'Korsordsbyggaren', repo: 'AD_Korsord', ersatt: 'begreppAD' },
   { namn: 'Flashcards', repo: 'PPTools', mapp: 'flashcards/', ersatt: 'Flashcards i PT_FLashcards' },
