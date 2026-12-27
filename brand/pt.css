@@ -424,6 +424,10 @@ a.pt-kort:hover { border-color: var(--accent); transform: translateY(-2px); }
 .pt-brak > :first-child { border-bottom: 2px solid currentColor; padding: 0 6px 2px; }
 .pt-brak > :last-child  { padding: 2px 6px 0; }
 .pt-brak .pt-svar { width: 3.5em; margin: 2px 0; }
+/* Bråk i bråk (bråk delat med bråk): huvudstrecket är längst och tjockast, de inre bråken lite mindre */
+.pt-brak .pt-brak { font-size: .82em; }
+.pt-brak:has(.pt-brak) > :first-child { border-bottom-width: 3px; padding: 0 8px 5px; }
+.pt-brak:has(.pt-brak) > :last-child  { padding: 5px 8px 0; }
 .pt-formel { font-weight: var(--fw-bold); font-size: 1.2rem; text-align: center; background: var(--surface2); border-radius: var(--radius-sm); padding: var(--space-2) var(--space-3); }
 .pt-uttryck { font-size: 1.25rem; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .pt-reglage { width: 100%; accent-color: var(--accent); }

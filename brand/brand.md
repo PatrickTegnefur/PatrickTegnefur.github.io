@@ -1,6 +1,8 @@
 # Brand & designguide: PT Design 2.0
 > Levande dokument för Patrick Tegnefurs undervisningsmaterial (PPTools och Matematikportalen)
-> Senast uppdaterad: 2026-12-25 · Ersätter "PT Ljus" från 2026-09-08
+> Senast uppdaterad: 2026-12-27 · Ersätter "PT Ljus" från 2026-09-08
+>
+> **Ändrat 2026-12-27:** alla divisioner skrivs som stående bråk, aldrig med kolon (avsnitt 4).
 >
 > **Ändrat 2026-12-25:** PT-loggan är hemknapp i bannern, skolans fågel byter tema i profilen AD, skolans logga står i sidfoten, temabytet är animerat som bläck och knappar fjädrar (avsnitt 6.1 och 6.10).
 >
@@ -170,18 +172,24 @@ b, strong, button, .badge { font-weight: 500; }
 
 ## 4. Matematik i text
 
-**Bråk och division står alltid uppställda**, aldrig som `7/8` på en rad i elevmaterial.
+**Alla divisioner skrivs som stående bråk, med tydlig täljare och tydlig nämnare.** Det gäller uppgifter, svar, lösningar, facit, bilder och utskrifter.
+
+- Aldrig kolon (`12 : 4`), aldrig `÷` och aldrig snedstreck på en rad (`7/8`).
+- Även bråk delat med bråk är ett stående bråk. Huvudstrecket är då längst och tjockast och står i höjd med likhetstecknet.
+- Kolon används bara för skala (`1:50 000`) och förhållanden. Enheter skrivs som vanligt (`km/h`).
+- Undantag: knappar på en miniräknare får ha `÷`, eftersom riktiga räknare har det.
 
 ```html
-<span class="pt-frac"><span>3</span><span>4</span></span>
+<span class="pt-brak"><span>3</span><span>4</span></span>
+
+<!-- 3/4 delat med 2/5: lägg bråk i täljaren och nämnaren -->
+<span class="pt-brak">
+  <span><span class="pt-brak"><span>3</span><span>4</span></span></span>
+  <span><span class="pt-brak"><span>2</span><span>5</span></span></span>
+</span>
 ```
 
-```css
-.pt-frac { display: inline-flex; flex-direction: column; align-items: center;
-           vertical-align: middle; line-height: 1.15; margin: 0 3px; }
-.pt-frac > :first-child { border-bottom: 2px solid currentColor; padding: 0 6px 2px; }
-.pt-frac > :last-child  { padding: 2px 6px 0; }
-```
+Stilen finns i `pt.css`, så du behöver inte skriva egen CSS.
 
 - Komponenten använder samma typsnitt som texten, så att bråken ser likadana ut överallt.
 - Svarsrutor (`<input>`) kan ligga direkt i täljare eller nämnare.
@@ -420,7 +428,7 @@ Verktygets egen CSS använder variablerna (`var(--accent)`, `var(--ak8)` osv.) i
 - [ ] Färger via variabler, inga egna hex-koder
 - [ ] Åk 7 teal, åk 8 gul, åk 9 rosa
 - [ ] Grönt bara för rätt, rött bara för fel, alltid med symbol och text
-- [ ] Bråk och division uppställda med `.pt-frac`
+- [ ] Alla divisioner är stående bråk med `.pt-brak`, inget kolon, `÷` eller snedstreck
 - [ ] Mörkt tema fungerar (`pt-tema`)
 - [ ] Figurer följer figurreglerna (avsnitt 5)
 - [ ] Mobile-first, testad på 375px, klickytor minst 44px
