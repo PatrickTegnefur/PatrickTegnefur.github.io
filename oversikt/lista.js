@@ -53,8 +53,8 @@ const GRUPPER = [
     { namn: 'Prioriteringsregler', kort: 'Föregångaren, har även bråk och negativa tal', repo: 'Prioriteringsregler' }
   ] },
   { namn: 'Bråk och procent', verktyg: [
-    { namn: 'Bråktavla', kort: 'Jämför bråk', repo: 'PPTools', mapp: 'brickwall/' },
-    { namn: 'Bråkbrickor', kort: 'Lägg och jämför brickor', repo: 'PPTools', mapp: 'fractiles/' },
+    { namn: 'Bråktavlan', kort: 'Se vilka bråk som är lika stora', repo: 'matteverktyg', mapp: 'braktavla/' },
+    { namn: 'Bråkbrickor', kort: 'Bygg, jämför och addera bråk med brickor', repo: 'matteverktyg', mapp: 'brakbrickor/' },
     { namn: 'Bråkjämföraren', kort: 'Strategier för att jämföra bråk', repo: 'jamfora-brak' },
     { namn: '100-rutan', kort: 'Bråk, decimaltal och procent', repo: 'PPTools', mapp: 'procentruta/' },
     { namn: 'DAH-ruta', kort: 'Delen, andelen och det hela', repo: 'PPTools', mapp: 'dah/' },
@@ -85,6 +85,8 @@ const ALDRE = [
   { namn: 'Miniräknare', repo: 'PPTools', mapp: 'calculator/', ersatt: 'Miniräknare i Lärarverktyg' },
   { namn: 'Positionssystemet', repo: 'PPTools', mapp: 'odometer/', ersatt: 'Trippmätaren i Lärarverktyg' },
   { namn: 'Klasstimer', repo: 'PPTools', mapp: 'timetimer/', ersatt: 'Klasstimer i Lärarverktyg' },
+  { namn: 'Bråktavla', repo: 'PPTools', mapp: 'brickwall/', ersatt: 'Bråktavlan i Matteverktyg' },
+  { namn: 'Bråkbrickor', repo: 'PPTools', mapp: 'fractiles/', ersatt: 'Bråkbrickor i Matteverktyg' },
   { namn: 'AD-wall', repo: 'PPTools', mapp: 'korsord/', ersatt: 'begreppAD' },
   { namn: 'Korsordsbyggaren', repo: 'AD_Korsord', ersatt: 'begreppAD' },
   { namn: 'Flashcards', repo: 'PPTools', mapp: 'flashcards/', ersatt: 'Flashcards i PT_FLashcards' },
