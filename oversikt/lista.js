@@ -49,7 +49,8 @@ const GRUPPER = [
     { namn: 'Laddade kulor, gånger', kort: 'Multiplikation med negativa tal', repo: 'PPTools', mapp: 'laddningsmodell/multiplikationdivision/' },
     { namn: 'Trippmätaren', kort: 'Gånger och delat med 10, 100 och 1 000', repo: 'lararverktyg', mapp: 'trippmatare/' },
     { namn: 'Multiplikationsruta', kort: 'Träna gångertabellen', repo: 'PPTools', mapp: 'multiply/' },
-    { namn: 'Räkneregler', kort: 'Prioritering, bråk och negativa tal', repo: 'Prioriteringsregler' }
+    { namn: 'Räkneregler', kort: 'Välj vad som ska räknas först, även med x', repo: 'matteverktyg', mapp: 'rakneregler/' },
+    { namn: 'Prioriteringsregler', kort: 'Föregångaren, har även bråk och negativa tal', repo: 'Prioriteringsregler' }
   ] },
   { namn: 'Bråk och procent', verktyg: [
     { namn: 'Bråktavla', kort: 'Jämför bråk', repo: 'PPTools', mapp: 'brickwall/' },
