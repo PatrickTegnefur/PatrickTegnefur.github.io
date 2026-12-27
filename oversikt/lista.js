@@ -11,7 +11,7 @@ const GITHUB = 'https://github.com/PatrickTegnefur/';
 /* Repon som samlar flera verktyg och har ett eget kort överst. */
 const SAMLINGAR = [
   { namn: 'Lärarverktyg', repo: 'lararverktyg', ikon: 'bankar', farg: 'bla', kort: 'Klasslistor, placering och namn' },
-  { namn: 'Matteverktyg', repo: 'matteverktyg', ikon: 'kalender', farg: 'orange', kort: 'Planering av matematiken' },
+  { namn: 'Matteverktyg', repo: 'matteverktyg', ikon: 'kalender', farg: 'orange', kort: 'Uppgifter, arbetsblad och planering' },
   { namn: 'ADlas', repo: 'adlas', ikon: 'karta', farg: 'lila', kort: 'Kartövningar i geografi' },
   { namn: 'begreppAD', repo: 'begreppad', ikon: 'korsord', farg: 'lila', kort: 'Korsord, quiz och memory' },
   { namn: 'PPTools', repo: 'PPTools', ikon: 'lada', farg: 'bla', kort: 'Verktygsbanken' }
@@ -32,6 +32,8 @@ const GRUPPER = [
   { namn: 'Planering och arbetsblad', verktyg: [
     { namn: 'Grovplanering', kort: 'Arbetsområden på klassernas lektioner', repo: 'matteverktyg', mapp: 'kalender/' },
     { namn: 'Planering', kort: 'Lärandemål och återkomster', repo: 'matteverktyg', mapp: 'planering/' },
+    { namn: 'Startuppgifter och exit-tickets', kort: 'Uppgifter till tavlan, bildspelet eller papper', repo: 'matteverktyg', mapp: 'uppgifter/' },
+    { namn: 'Arbetsblad', kort: 'Lösta exempel, rutinuppgifter och textproblem', repo: 'matteverktyg', mapp: 'arbetsblad/' },
     { namn: 'Uppgiftsbanken', kort: 'Bygg arbetsblad av färdiga uppgifter', repo: 'PT_Arbetsblad' },
     { namn: 'Räkneträning', kort: 'Arbetsblad på papper eller skärm', repo: 'PPTools', mapp: 'arbetsblad/8tal/' },
     { namn: 'Checklistor', kort: 'Skriv ut checklistor till eleverna', repo: 'PPTools', mapp: 'checklista.html' }
