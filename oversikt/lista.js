@@ -44,6 +44,7 @@ const GRUPPER = [
     { namn: 'Kartprojektioner', kort: 'Jämför kartor av jordklotet', repo: 'adlas', mapp: 'kartprojektioner/' }
   ] },
   { namn: 'Taluppfattning', verktyg: [
+    { namn: 'Uppställningar', kort: 'De fyra räknesätten, en siffra i taget', repo: 'matteverktyg', mapp: 'uppstallningar/' },
     { namn: 'Tallinje', kort: 'Negativa tal på tallinjen', repo: 'PPTools', mapp: 'numberline/addsub/' },
     { namn: 'Laddade kulor, plus och minus', kort: 'Negativa tal med laddningsmodellen', repo: 'PPTools', mapp: 'laddningsmodell/additionsubtraktion/' },
     { namn: 'Laddade kulor, gånger', kort: 'Multiplikation med negativa tal', repo: 'PPTools', mapp: 'laddningsmodell/multiplikationdivision/' },
