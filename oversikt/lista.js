@@ -64,7 +64,7 @@ const GRUPPER = [
   ] },
   { namn: 'Algebra och samband', verktyg: [
     { namn: 'Balansmetoden', kort: 'Lös ekvationer, samma sak i båda led', repo: 'matteverktyg', mapp: 'balansmetoden/' },
-    { namn: 'Balansmetoden, äldre', kort: 'Har även bråk i båda led och tävling', repo: 'algebra_balansmetoden' },
+    { namn: 'Balansmetoden, äldre', kort: 'Har även tävling och lösning på papper', repo: 'algebra_balansmetoden' },
     { namn: 'Förenkla uttryck', kort: 'Åtta nivåer', repo: 'forenkla_algebraiska_uttryck' },
     { namn: 'Talföljder och mönster', kort: 'Hitta mönstret och formeln', repo: 'algebra_Monster' },
     { namn: 'Koordinatsystem', kort: 'Punkter, koordinater och avstånd', repo: 'Koordinatsystem' },
