@@ -1,8 +1,12 @@
 # Brand & designguide: PT Design 2.0
 > Levande dokument för Patrick Tegnefurs undervisningsmaterial (PPTools och Matematikportalen)
-> Senast uppdaterad: 2026-12-27 · Ersätter "PT Ljus" från 2026-09-08
+> Senast uppdaterad: 2026-12-28 · Ersätter "PT Ljus" från 2026-09-08
+>
+> **Ändrat 2026-12-28:** samlingssidorna är hemskärmar med appikoner (avsnitt 7c).
 >
 > **Ändrat 2026-12-27:** alla divisioner skrivs som stående bråk, aldrig med kolon (avsnitt 4).
+>
+> **Ändrat 2026-12-26:** nytt avsnitt 7b om landningssidor, efter ADlas startsida.
 >
 > **Ändrat 2026-12-25:** PT-loggan är hemknapp i bannern, skolans fågel byter tema i profilen AD, skolans logga står i sidfoten, temabytet är animerat som bläck och knappar fjädrar (avsnitt 6.1 och 6.10).
 >
@@ -34,6 +38,8 @@ Skolprofilens tre färger: teal, gul och rosa.
 
 **Var gradienten får användas:**
 - Bannern (header) på alla sidor i ljust tema.
+- Toppdelen på en landningssida, som en förlängning av bannern (avsnitt 7b).
+- Hela bakgrunden på en hemskärm (avsnitt 7c).
 - En tunn linje (3px) under bannern i mörkt tema.
 - Logotyp och enstaka dekorativa detaljer, till exempel ambient-bubblorna.
 
@@ -128,7 +134,7 @@ Samma grundstil, två ansikten. Profilen väljs med `data-profil` på `<html>`.
 | Knappar | Bläck `#3D3A4B` / mörkt `#E6E5E1` | Djup lila `#7946D1` / mörkt `#A684E0` |
 | Logga i bannern (hemknapp) | PT-loggan, bara cirkeln med TP, i bannerns textfärg | PT-loggan i lila + "PT Verktyg" |
 | Temaknapp | Skolans fågel: bläck i ljust, skolans färger i mörkt | Måne och sol |
-| Sidfot | "Skapad av Patrick Tegnefur" + skolans logga | Namnet i bannern |
+| Sidfot | "© Patrick Tegnefur" + skolans logga | Namnet i bannern |
 
 Båda profilerna har ljust och mörkt tema. Typsnitt, palett, figurstil och komponenter är desamma.
 
@@ -319,6 +325,77 @@ URL-konventioner: `?ak=7|8|9` filtrerar på årskurs. Utan parameter visas alla.
 
 ---
 
+## 7b. Landningssidor
+
+Landningssidan är det första man möter i ett verktyg eller på en sajt med flera övningar. Förebilden är ADlas, `https://patricktegnefur.github.io/adlas/`. Ett verktyg med bara en funktion behöver ingen landningssida, utan öppnas direkt.
+
+### Tanken
+1. **Igång på ett tryck.** Eleven ska kunna börja öva utan att läsa, ställa in eller förstå hur sidan är uppbyggd.
+2. **Visa i stället för att förklara.** Bilder och korta namn gör jobbet. En fråga som rubrik, högst en mening under en rubrik och ingen välkomsttext.
+3. **Eleven först, läraren hittar ändå.** Lärarens väg in är en tydlig genväg, men aldrig det första man ser.
+4. **Något som lever.** En rörlig detalj som hör till ämnet ger sidan karaktär. Resten är lugnt.
+
+### Ordningen på sidan
+
+| Del | Innehåll | Regel |
+|---|---|---|
+| Toppdel | En fråga ("Vad vill du öva på?"), filtret och en levande figur | Högst 256 px hög på dator och 340 px på mobil, med bannern inräknad |
+| Öva direkt | Fem till sex färdiga korta pass, det sista är en överraskning | Startar med en gång. Göms när man har valt ett filter |
+| Genvägar | "Fortsätt med …" och "Skapa en egen" | Fortsätt syns bara om det finns något att fortsätta med |
+| Bildkort | Allt innehåll, ett kort per område | Övningarna ligger som pillar direkt på kortet, inte bakom ett extra klick |
+| Sidfot | "© Patrick Tegnefur" och skolans logga | Som på alla sidor |
+| Villkor | `LICENSE.md` i repot, samma text som i matteverktyg | Bara i repot, inte på sidorna |
+
+### Toppdelen
+- Bannern och toppdelen delar samma bakgrundsbild, så att de ser ut som en enda yta. Bilden är signaturgradienten med ett svagt veckmönster (`veck-ljus.svg`). I mörkt tema är den nästan svart (`veck-mork.svg`).
+- Bannern ligger kvar när man rullar och har alltid en tät bakgrund. Innehåll får aldrig synas bakom knapparna.
+- Figuren ritas i bläck och vitt och hör till ämnet: en jordglob i ADlas, en cirkel som rullar ut π på matematiksidan. Den rör sig en gång när sidan öppnas och stannar sedan. Ett tryck startar den igen.
+
+### Filtret
+- En vit, rundad rad med tre till fem val, där "Alla" står först. Markeringen är mörk och glider till det nya valet.
+- När man rullar fäster filtret under bannern som en tät rad.
+- Korten glider ut och in åt samma håll som markeringen. Är filtret fäst börjar det nya urvalet från rubriken.
+
+### Bildkorten
+- Bilden är två eller tre platta fält i teal, gul och rosa med sneda kanter, och en enkel figur i bläck och vitt ovanpå. Fälten delas olika så att korten inte blir likadana. Här är färgerna dekoration och betyder inte årskurs. På matematiksidan har korten i stället årskursens färg.
+- En detalj i figuren rör sig när man pekar på eller trycker på kortet, till exempel kartnålen som hoppar.
+- Kortet har radie `--radius-lg` och skugga men ingen kant, eftersom bilden redan ramar in det.
+- Namnet är kort och står i Montserrat 700. Beskrivning bara när namnet inte räcker.
+
+### Efter kortet
+- Finns det flera sätt att öva väljer eleven sätt först, under en fråga som "Hur vill du öva?". Övningen fyller sedan hela fönstret, utan banner och sidfot, med ett kryss tillbaka till landningssidan.
+- En länk som läraren har delat går direkt till övningen, förbi landningssidan.
+
+### Rörelse, minne och teknik
+- Korten tonar in ett i taget med 50 ms mellanrum. Under `prefers-reduced-motion: reduce` står allt stilla och figuren visas färdig.
+- Det senaste passet sparas bara i webbläsaren (`localStorage`), aldrig på någon server.
+- Muspekarens effekter ligger i `@media (hover: hover)`, annars hänger de kvar på pekskärm.
+- Koden att utgå från finns i ADlas: `css/startvy.css`, `js/startvy.js` och `bild/`.
+
+### Anpassa efter mottagaren
+
+| | Elever (AD) | Lärare |
+|---|---|---|
+| Rubrik i toppdelen | En fråga | Ingen, verktygen ska nås direkt |
+| Kort | Stora bildkort | Kompakta kort med ikon |
+| Levande figur | Ja | Nej, temabytet räcker |
+| Öva direkt | Ja | Nej |
+
+---
+
+## 7c. Hemskärmen
+
+Samlingssidor där läraren väljer verktyg ser ut som hemskärmen på en telefon: Lärarverktyg, Matteverktyg och Översikt. Koden är gemensam, `brand/hemskarm.css` och `brand/hemskarm.js`, och hur den används står överst i js-filen.
+
+- Bakgrunden är signaturgradienten med veckmönstret över hela sidan, och den står stilla när man rullar. I mörkt tema är den nästan svart.
+- Varje verktyg är en appikon: en platta i gruppens basfärg med en figur i bläck och vitt, och namnet under. Färgen visar gruppen och betyder inte årskurs.
+- Namnet får vara högst två rader. Är det för långt anges ett `kortnamn`.
+- Är verktygen fler än ungefär 20 blir varje grupp en mapp.
+- Sökfältet ligger överst. Enter öppnar den första träffen.
+- Dockan längst ned har lärarens vanligaste verktyg, högst sju på dator och fyra på mobil. Den ändras med knappen Ändra och sparas bara i webbläsaren.
+
+---
+
 ## 8. Verktygsbanken (PT Verktyg)
 
 Fristående startsida för klassrumsverktyg som pinnas som app i Edge. Samma banner, palett och typsnitt som resten, med glaskort.
@@ -431,5 +508,6 @@ Verktygets egen CSS använder variablerna (`var(--accent)`, `var(--ak8)` osv.) i
 - [ ] Alla divisioner är stående bråk med `.pt-brak`, inget kolon, `÷` eller snedstreck
 - [ ] Mörkt tema fungerar (`pt-tema`)
 - [ ] Figurer följer figurreglerna (avsnitt 5)
+- [ ] Landningssidan följer avsnitt 7b, om verktyget har en: igång på ett tryck, en fråga som rubrik, tät banner
 - [ ] Mobile-first, testad på 375px, klickytor minst 44px
 - [ ] Alla texter på svenska

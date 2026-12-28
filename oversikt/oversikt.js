@@ -1,4 +1,4 @@
-/* Ritar översikten av listan i lista.js och sköter sökning, filter och Kopiera länk. */
+/* Ritar översikten av listan i lista.js: hemskärmen, och listan med sökning, filter och Kopiera länk. */
 (() => {
   const $ = id => document.getElementById(id);
   const samlingar = new Map(SAMLINGAR.map(s => [s.repo, s.namn]));
@@ -63,7 +63,18 @@
     clearTimeout(klocka); klocka = setTimeout(() => $('besked').classList.remove('syns'), 2500);
   });
 
-  // Bannern får skugga när man har skrollat
-  const banner = document.querySelector('.pt-banner'), skugga = () => banner.classList.toggle('skrollad', scrollY > 2);
-  addEventListener('scroll', skugga, { passive: true }); skugga();
+  /* ---------- Hemskärmen ---------- */
+  Hemskarm({
+    mal: $('hemskarm'), ikoner: IKONER, mappar: true, nyckel: 'oversikt-docka',
+    docka: ['Placering', 'Klasstimer', 'Startuppgifter och exit-tickets', 'Miniräknare'],
+    appar: SAMLINGAR.map(s => ({ ...s, lank: adress(s) })),
+    grupper: GRUPPER.map(g => ({ ...g, namn: g.mapp || g.namn, verktyg: g.verktyg.map(v => ({ ...v, lank: adress(v) })) })),
+    fot: '<a class="pt-knapp pt-knapp--sekundar" href="#lista">Lista med repon och äldre versioner</a>'
+  });
+  const visa = () => {
+    const lista = location.hash === '#lista';
+    document.documentElement.classList.toggle('pt-hemskarm', !lista);
+    $('hemskarm').hidden = lista; $('listvy').hidden = !lista; scrollTo(0, 0);
+  };
+  addEventListener('hashchange', visa); visa();
 })();
