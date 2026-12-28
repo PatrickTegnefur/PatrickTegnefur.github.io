@@ -1,0 +1,102 @@
+/* ==========================================================================
+   PT Design 2.0: Hemskärmen
+   Samlingssidor där verktygen ligger som appikoner på skolans gradient.
+   Används av Lärarverktyg, Matteverktyg och Översikt tillsammans med hemskarm.js.
+   Sidan har <html class="pt-hemskarm">. Alla klasser börjar med hs-.
+   ========================================================================== */
+:root { --hs-platta: 84px; --hs-mork: #100e28;
+  --hs-bild: url("veck-ljus.svg"), linear-gradient(120deg, #66C7C2 0%, #FDD785 50%, #EC6095 100%); }
+:root[data-theme="dark"] { --hs-bild: url("veck-mork.svg"), linear-gradient(180deg, #212121, #1B1A21); }
+
+/* Bakgrunden står stilla. Bannern visar samma del av bilden, så att skarven inte syns. */
+:root.pt-hemskarm { background: var(--bg); }
+.pt-hemskarm body.pt { background: none; overflow-x: clip; }
+.pt-hemskarm body.pt::before { content: ""; position: fixed; inset: 0 0 auto; height: 100vh; z-index: -1; background: var(--hs-bild); background-size: 100% 100%; background-repeat: no-repeat; }
+.pt-hemskarm .pt-banner { height: 64px; flex-wrap: nowrap; background: var(--hs-bild); background-size: 100% 100vh; background-position: 0 0; background-repeat: no-repeat; transition: box-shadow .25s; }
+.pt-hemskarm .pt-banner:not(.skrollad) { box-shadow: none; border-bottom: 0 !important; }
+.pt-hemskarm .pt-sidfot { color: var(--text); padding-bottom: 140px; }   /* plats för dockan */
+
+.hs { width: 100%; max-width: 960px; margin: 0 auto; padding: 24px 20px 32px; flex: 1; }
+.hs section { margin-bottom: 28px; }
+.pt .hs h2 { margin: 0 0 10px; font-size: 1.15rem; }
+.hs-rutor { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 14px 8px; }
+
+/* ---------- Sökfältet ---------- */
+.hs-sok { position: relative; display: block; max-width: 480px; margin: 0 auto 28px; }
+.hs-sok svg { position: absolute; left: 18px; top: 50%; width: 22px; height: 22px; margin-top: -11px; fill: none; stroke: var(--muted); stroke-width: 2.4; stroke-linecap: round; }
+.hs-sok input { width: 100%; min-height: 52px; padding: 8px 20px 8px 52px; border: 0; border-radius: 999px; background: var(--surface); color: var(--text); font: 300 1.05rem var(--font-body); box-shadow: 0 6px 24px rgba(16,14,40,.16); }
+.pt .hs-sok input:focus-visible { border-radius: 999px; }
+.hs-sok input::placeholder { color: var(--muted); opacity: 1; }
+
+/* ---------- Appikonen: en färgad platta med en figur i bläck och vitt ---------- */
+.hs-app { position: relative; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 6px 2px; border: 0; background: none; font: 500 .95rem/1.25 var(--font-body); text-align: center; text-decoration: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.pt .hs-app { color: var(--text); }
+.pt .hs-app:focus-visible { outline: 3px solid var(--text); border-radius: 18px; }
+.hs-namn { max-width: 100%; overflow-wrap: break-word; }
+.hs-platta { display: grid; place-items: center; flex: none; width: var(--hs-platta); height: var(--hs-platta); border-radius: 26%; background: linear-gradient(135deg, rgba(255,255,255,.28) 0 50%, transparent 50%) var(--f);
+  box-shadow: 0 1px 2px rgba(16,14,40,.22), 0 6px 16px rgba(16,14,40,.16); transition: transform .3s var(--studs); }
+.hs-ikon { width: 62%; height: 62%; fill: none; stroke: var(--hs-mork); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; overflow: visible; }
+.hs-ikon .y { fill: #fff; }
+.hs-ikon .r { transition: transform .35s var(--studs); transform-box: fill-box; transform-origin: center; }
+.hs-app:active .hs-platta { transform: scale(.9); }
+.hs-app:active .r { transform: var(--till); }
+@media (hover: hover) {
+  .hs-app:hover .hs-platta { transform: translateY(-4px) scale(1.04); }
+  .hs-app:hover .r { transform: var(--till); }
+}
+
+/* ---------- Mappar: en ljus ruta med de fyra första verktygen ---------- */
+.hs-mappar { --hs-platta: 104px; }
+.hs-mappar .hs-rutor { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 20px 8px; }
+.hs-mapp { grid-template-columns: repeat(2, 1fr); grid-template-rows: repeat(2, 1fr); gap: 7px; padding: 11px; background: rgba(255,255,255,.62); }
+.hs-mapp i { display: grid; place-items: center; width: 100%; height: 100%; border-radius: 26%; background: var(--f); }
+.hs-mapp .hs-ikon { width: 74%; height: 74%; stroke-width: 3.6; }
+:root[data-theme="dark"] .hs-mapp { background: #44424F; }
+
+.hs-lada { width: min(620px, calc(100vw - 32px)); max-height: min(80vh, 720px); padding: 24px; border: 0; border-radius: 32px; background: var(--surface); color: var(--text); box-shadow: 0 24px 80px rgba(16,14,40,.4); }
+.hs-lada::backdrop { background: rgba(16,14,40,.5); }
+.hs-lada[open] { animation: hs-lada .32s cubic-bezier(.2,1.2,.4,1); }
+.hs-lada header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.pt .hs-lada h2 { margin: 0; font-size: 1.4rem; }
+@keyframes hs-lada { from { opacity: 0; transform: translate(var(--dx, 0), var(--dy, 0)) scale(.25); } }
+.hs-stang { width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 50%; background: var(--surface2); color: inherit; cursor: pointer; }
+.hs-stang svg { width: 20px; fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; }
+
+/* ---------- Dockan ---------- */
+.hs-docka { --hs-platta: 60px; position: fixed; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); z-index: 60; transform: translateX(-50%); display: flex; align-items: center; gap: 12px; max-width: calc(100vw - 20px); padding: 12px 14px; border-radius: 28px; background: var(--surface); box-shadow: 0 12px 40px rgba(16,14,40,.3); }
+.hs-docka .hs-app { padding: 0; }
+.hs-docka .hs-namn { position: absolute; bottom: calc(100% + 16px); padding: 4px 12px; border-radius: 999px; background: var(--hs-mork); color: #fff; font-size: .85rem; white-space: nowrap; max-width: none; opacity: 0; pointer-events: none; transition: opacity .15s; }
+.hs-docka .hs-app:focus-visible .hs-namn { opacity: 1; }
+@media (hover: hover) { .hs-docka .hs-app:hover .hs-namn { opacity: 1; } }
+.hs-andra { min-width: 60px; min-height: 60px; padding: 0 10px; border: 0; border-left: 1.5px solid var(--border); background: none; color: var(--text); font: 500 .9rem var(--font-body); cursor: pointer; }
+.pt .hs-docka p { margin: 0; padding: 0 8px; }
+
+/* Ändra-läget: ikonerna darrar och får ett märke med plus eller minus */
+.hs-andrar .hs-app .hs-platta { animation: hs-darr .28s ease-in-out infinite alternate; }
+.hs-andrar .hs-app:nth-child(2n) .hs-platta { animation-delay: -.14s; }
+@keyframes hs-darr { from { transform: rotate(-1.6deg); } to { transform: rotate(1.6deg); } }
+.hs-marke { position: absolute; top: 0; left: calc(50% - var(--hs-platta) / 2 - 8px); z-index: 1; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 50%; background: var(--hs-mork); color: #fff; box-shadow: 0 0 0 2px var(--surface); }
+.hs-docka .hs-marke { top: -8px; }
+.hs-marke svg { width: 16px; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; }
+
+/* Raden längst ned för det som hör till sidan, till exempel demoläget */
+.hs-fot { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 20px; }
+.pt .hs-fot p { margin: 0; }
+
+.hs-in { animation: hs-in .5s cubic-bezier(.2,.8,.2,1) backwards; animation-delay: calc(min(var(--i, 0), 14) * 35ms); }
+@keyframes hs-in { from { opacity: 0; transform: translateY(22px); } }
+
+@media (max-width: 760px) {
+  :root { --hs-platta: 66px; }
+  .hs { padding: 16px 12px 24px; }
+  .hs-rutor { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px 4px; }
+  .hs-app { font-size: .82rem; }
+  .hs-mappar { --hs-platta: 86px; }
+  .hs-mappar .hs-rutor { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 4px; }
+  .hs-mappar .hs-app { font-size: .88rem; }
+  .hs-lada { padding: 16px; } .hs-lada .hs-rutor { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .hs-docka { --hs-platta: 54px; gap: 10px; } .hs-docka .hs-app:nth-child(n+5) { display: none; }
+  .hs-andra { min-width: 52px; padding: 0 4px 0 10px; }
+}
+@media (prefers-reduced-motion: reduce) { .hs-in, .hs-lada[open], .hs-andrar .hs-platta { animation: none !important; } .hs-platta, .hs-ikon .r { transition: none; } }
+@media print { .hs-docka { display: none; } }

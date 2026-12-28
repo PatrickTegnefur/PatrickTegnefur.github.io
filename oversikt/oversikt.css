@@ -1,9 +1,10 @@
 /* Översiktens utseende utöver PT Design 2.0. Toppdelen är samma som på Lärarverktygens startsida. */
-:root { --bla-yta: var(--bla-ljus); --lila-yta: var(--lila-ljus); --orange-yta: var(--orange-ljus);
+:root { --bla-yta: var(--bla-ljus); --lila-yta: var(--lila-ljus); --orange-yta: var(--orange-ljus); --teal-yta: var(--teal-ljus); --gul-yta: var(--gul-ljus);
   --topp: 220px; --toppbild: url("veck-ljus.svg"), linear-gradient(120deg, #66C7C2 0%, #FDD785 50%, #EC6095 100%); }
-:root[data-theme="dark"] { --bla-yta: #2B4560; --lila-yta: #463768; --orange-yta: #5C3B22;
+:root[data-theme="dark"] { --bla-yta: #2B4560; --lila-yta: #463768; --orange-yta: #5C3B22; --teal-yta: #23504E; --gul-yta: #5A4A26;
   --toppbild: url("veck-mork.svg"), linear-gradient(180deg, #212121, #1B1A21); }
-[hidden] { display: none !important; }
+[hidden], .pt-hemskarm .topp { display: none !important; }
+.pt .sokrad a.pt-pill { color: var(--muted); text-decoration: none; }
 
 .pt-banner, .topp { background-image: var(--toppbild); background-size: 100% var(--topp); background-repeat: no-repeat; }
 .pt-banner { height: 64px; background-position: 0 0; transition: box-shadow .25s; }

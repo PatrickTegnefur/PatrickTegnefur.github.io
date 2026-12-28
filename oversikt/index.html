@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <!-- Läser valt tema och textstorlek innan sidan ritas, så att den inte blinkar -->
-  <script>try{var d=document.documentElement,s=localStorage;d.dataset.theme=s.getItem('pt-tema')||'light';d.dataset.storlek=s.getItem('pt-storlek')||'normal'}catch(e){}</script>
+  <script>try{var d=document.documentElement,s=localStorage;d.dataset.theme=s.getItem('pt-tema')||'light';d.dataset.storlek=s.getItem('pt-storlek')||'normal';d.classList.toggle('pt-hemskarm',location.hash!=='#lista')}catch(e){}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <title>Översikt</title>
@@ -11,7 +11,8 @@
   <link rel="apple-touch-icon" href="https://patricktegnefur.github.io/brand/logos/pt-ikon-180.png">
   <link rel="stylesheet" href="https://patricktegnefur.github.io/brand/pt.css">
   <script src="https://patricktegnefur.github.io/brand/pt.js" defer></script>
-  <link rel="stylesheet" href="oversikt.css?v=1">
+  <link rel="stylesheet" href="../brand/hemskarm.css?v=1">
+  <link rel="stylesheet" href="oversikt.css?v=2">
 </head>
 <body class="pt">
   <header class="pt-banner">
@@ -26,12 +27,15 @@
     </div>
   </header>
 
-  <div class="topp" aria-hidden="true"></div>
+  <main class="hs" id="hemskarm"></main>
 
-  <main class="pt-main">
+  <!-- Listan med repon, kopiera länk och äldre versioner. Visas när adressen slutar på #lista. -->
+  <div class="topp" aria-hidden="true"></div>
+  <main class="pt-main" id="listvy" hidden>
     <div class="pt-kort sokrad" role="search">
       <input id="sok" type="search" placeholder="Sök verktyg" aria-label="Sök verktyg" autocomplete="off">
       <div class="pt-pillar">
+        <a class="pt-pill" href="#">Visa som appar</a>
         <button class="pt-pill" type="button" data-filter="alla" aria-pressed="true">Alla</button>
         <button class="pt-pill" type="button" data-filter="fria" aria-pressed="false">Fristående</button>
       </div>
@@ -55,7 +59,9 @@
     <img class="pt-sidfot__skola bara-morkt" src="https://patricktegnefur.github.io/brand/logos/ad-logo-neg.png" alt="Alfred Dalinskolan">
   </footer>
 
-  <script src="lista.js?v=12"></script>
-  <script src="oversikt.js?v=1"></script>
+  <script src="ikoner.js?v=1"></script>
+  <script src="lista.js?v=13"></script>
+  <script src="../brand/hemskarm.js?v=1"></script>
+  <script src="oversikt.js?v=2"></script>
 </body>
 </html>
