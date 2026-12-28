@@ -13,7 +13,7 @@ const SAMLINGAR = [
   { namn: 'Lärarverktyg', repo: 'lararverktyg', ikon: 'bankar', farg: 'bla', kort: 'Klasslistor, placering och namn' },
   { namn: 'Matteverktyg', repo: 'matteverktyg', ikon: 'kalender', farg: 'orange', kort: 'Uppgifter, arbetsblad och planering' },
   { namn: 'ADlas', repo: 'adlas', ikon: 'karta', farg: 'lila', kort: 'Kartövningar i geografi' },
-  { namn: 'begreppAD', repo: 'begreppad', ikon: 'korsord', farg: 'lila', kort: 'Korsord, quiz och memory' },
+  { namn: 'pluggAD', repo: 'pluggad', ikon: 'korsord', farg: 'lila', kort: 'Flashcards, quiz och korsord' },
   { namn: 'PPTools', repo: 'PPTools', ikon: 'lada', farg: 'bla', kort: 'Verktygsbanken' }
 ];
 
@@ -89,8 +89,8 @@ const ALDRE = [
   { namn: 'Klasstimer', repo: 'PPTools', mapp: 'timetimer/', ersatt: 'Klasstimer i Lärarverktyg' },
   { namn: 'Bråktavla', repo: 'PPTools', mapp: 'brickwall/', ersatt: 'Bråktavlan i Matteverktyg' },
   { namn: 'Bråkbrickor', repo: 'PPTools', mapp: 'fractiles/', ersatt: 'Bråkbrickor i Matteverktyg' },
-  { namn: 'AD-wall', repo: 'PPTools', mapp: 'korsord/', ersatt: 'begreppAD' },
-  { namn: 'Korsordsbyggaren', repo: 'AD_Korsord', ersatt: 'begreppAD' },
+  { namn: 'AD-wall', repo: 'PPTools', mapp: 'korsord/', ersatt: 'pluggAD' },
+  { namn: 'Korsordsbyggaren', repo: 'AD_Korsord', ersatt: 'pluggAD' },
   { namn: 'Flashcards', repo: 'PPTools', mapp: 'flashcards/', ersatt: 'Flashcards i PT_FLashcards' },
   { namn: 'AD Flashcards', repo: 'AD_FLASHCARDS', ersatt: 'Flashcards i PT_FLashcards' },
   { namn: 'Uppgiftsbanken', repo: 'PT_worksheets', ersatt: 'Uppgiftsbanken i PT_Arbetsblad' },
