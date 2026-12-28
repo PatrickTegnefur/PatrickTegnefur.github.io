@@ -25,7 +25,10 @@ const GRUPPER = [
     { namn: 'Klasslistor', kort: 'Lägg in klassen en gång', repo: 'lararverktyg', mapp: 'klasser/' },
     { namn: 'Placering', kort: 'Sal, regler, närvaro och utskrift', repo: 'lararverktyg', mapp: 'placering/' },
     { namn: 'Namnplockare', kort: 'Dra en slumpmässig elev', repo: 'lararverktyg', mapp: 'namn/' },
+    { namn: 'Slumpa grupper', kort: 'Blandade nivåer, liknande nivåer eller ren slump', repo: 'lararverktyg', mapp: 'grupper/' },
     { namn: 'Klasstimer', kort: 'En tid eller flera delar, i litet fönster', repo: 'lararverktyg', mapp: 'klasstimer/' },
+    { namn: 'Brain break', kort: 'Tre korta tävlingar på 2 till 4 minuter', repo: 'lararverktyg', mapp: 'paus/' },
+    { namn: 'Kluringen', kort: 'En klurig uppgift med ledtrådar, en i taget', repo: 'matteverktyg', mapp: 'kluringar/' },
     { namn: 'Tärning', kort: 'Tärning i 3D', repo: 'PPTools', mapp: 'dice/' },
     { namn: 'Miniräknare', kort: 'Stor för tavlan', repo: 'lararverktyg', mapp: 'miniraknare/' }
   ] },
