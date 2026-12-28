@@ -51,6 +51,7 @@ const GRUPPER = [
   ] },
   { id: 'tal', namn: 'Taluppfattning', farg: 'teal', verktyg: [
     { namn: 'Uppställningar', kortnamn: 'Uppställ\u00ADningar', ikon: 'uppstallning', kort: 'De fyra räknesätten, en siffra i taget', repo: 'matteverktyg', mapp: 'uppstallningar/' },
+    { namn: 'Flera sätt att räkna', kortnamn: 'Flera sätt', ikon: 'flerasatt', kort: 'Jämför metoder, med heltal och decimaltal', repo: 'matteverktyg', mapp: 'flera-satt/' },
     { namn: 'Tallinje', ikon: 'tallinje', kort: 'Negativa tal på tallinjen', repo: 'PPTools', mapp: 'numberline/addsub/' },
     { namn: 'Laddade kulor, plus och minus', kortnamn: 'Kulor, plus och minus', ikon: 'kulor', kort: 'Negativa tal med laddningsmodellen', repo: 'PPTools', mapp: 'laddningsmodell/additionsubtraktion/' },
     { namn: 'Laddade kulor, gånger', kortnamn: 'Kulor, gånger', ikon: 'kulorg', kort: 'Multiplikation med negativa tal', repo: 'PPTools', mapp: 'laddningsmodell/multiplikationdivision/' },

@@ -6,6 +6,7 @@ const IKONER = {
   blad: '<path class="y" d="M10 5h20l8 8v30H10z"/><path d="M30 5v8h8M16 14h7"/><path class="r" style="--till: translateX(3px)" d="M16 23h15M16 30h15M16 37h9"/>',
   vag: '<path d="M24 8v32M15 40h18M8 14h32"/><path class="y" d="M2 27l6-13 6 13a6 6 0 0 1-12 0zM34 27l6-13 6 13a6 6 0 0 1-12 0z"/>',
   figurer: '<path class="y" d="M5 41L19 11l14 30z"/><path d="M14.5 41v-4a5 5 0 0 0-7.4-.6"/><path class="r" style="--till: translate(-3px, 3px)" d="M30 24L41 9l4 3-11 15-5 2z"/>',
+  flerasatt: '<circle class="y" cx="9" cy="24" r="5"/><circle class="y" cx="39" cy="24" r="5"/><path d="M12 20C17 9 31 9 36 20M14 24h4M22 24h4M30 24h4"/><path class="r" style="--till: translateY(3px)" d="M12 28c5 11 19 11 24 0"/>',
   uppstallning: '<rect class="y" x="8" y="5" width="32" height="38" rx="4"/><path d="M26 13v5M34 13v5M26 23v5M34 23v5M13 25.5h6M13 33h22"/><path class="r" style="--till: translateY(2px)" d="M26 37.5h1M34 37.5h1"/>',
   regler: '<path d="M15 9C7 17 7 31 15 39M33 9c8 8 8 22 0 30"/><circle class="y" cx="24" cy="24" r="8"/><path class="r" style="--till: scale(1.25)" d="M24 20v8M20 24h8"/>',
   raknare: '<rect x="9" y="5" width="30" height="38" rx="5"/><rect class="y" x="15" y="11" width="18" height="8" rx="2"/><path class="r" style="--till: scale(1.12)" d="M16 27h1M24 27h1M32 27h1M16 35h1M24 35h1M32 35h1"/>',
