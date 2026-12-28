@@ -75,9 +75,7 @@ const GRUPPER = [
   { namn: 'Geometri', verktyg: [
     { namn: 'Geometri', kort: 'Sammanfattning åk 8', repo: 'PPTools', mapp: 'geometri26/' },
     { namn: 'Geometriska kroppar', kort: '3D-figurer och begränsningsarea', repo: 'PPTools', mapp: '3dfigurer/' },
-    { namn: 'Rita figurer', kort: 'Till prov och arbetsblad', repo: 'PPTools', mapp: 'ritafigurer/2dfigurer/' },
-    { namn: 'Rita sammansatta figurer', kort: 'Egna figurer med hörn och mått', repo: 'PPTools', mapp: 'ritafigurer/sammansatta2d/' },
-    { namn: 'Rita sammansatta kroppar', kort: 'Kroppar som sitter ihop', repo: 'PPTools', mapp: 'ritafigurer/sammansatta3d/' }
+    { namn: 'Matematikfigurer', kort: 'Rita figurer och kroppar till prov och bildspel', repo: 'matteverktyg', mapp: 'figurer/' }
   ] }
 ];
 
@@ -89,6 +87,9 @@ const ALDRE = [
   { namn: 'Klasstimer', repo: 'PPTools', mapp: 'timetimer/', ersatt: 'Klasstimer i Lärarverktyg' },
   { namn: 'Bråktavla', repo: 'PPTools', mapp: 'brickwall/', ersatt: 'Bråktavlan i Matteverktyg' },
   { namn: 'Bråkbrickor', repo: 'PPTools', mapp: 'fractiles/', ersatt: 'Bråkbrickor i Matteverktyg' },
+  { namn: 'Rita figurer', repo: 'PPTools', mapp: 'ritafigurer/2dfigurer/', ersatt: 'Matematikfigurer i Matteverktyg' },
+  { namn: 'Rita sammansatta figurer', repo: 'PPTools', mapp: 'ritafigurer/sammansatta2d/', ersatt: 'Matematikfigurer i Matteverktyg' },
+  { namn: 'Rita sammansatta kroppar', repo: 'PPTools', mapp: 'ritafigurer/sammansatta3d/', ersatt: 'Matematikfigurer i Matteverktyg' },
   { namn: 'AD-wall', repo: 'PPTools', mapp: 'korsord/', ersatt: 'pluggAD' },
   { namn: 'Korsordsbyggaren', repo: 'AD_Korsord', ersatt: 'pluggAD' },
   { namn: 'Flashcards', repo: 'PPTools', mapp: 'flashcards/', ersatt: 'Flashcards i PT_FLashcards' },
