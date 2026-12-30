@@ -39,7 +39,8 @@ const GRUPPER = [
     { namn: 'Algebraloppet', kortnamn: 'Algebra\u00ADloppet', ikon: 'loppet', kort: 'Spel för två, på skärm eller utskrivet', repo: 'matteverktyg', mapp: 'algebraloppet/' },
     { namn: 'Närmast 1000', ikon: 'narmast', kort: 'Placera tärningens siffror, för klassen eller i par', repo: 'matteverktyg', mapp: 'narmast/' },
     { namn: 'Fyra i rad', ikon: 'fyra', kort: 'Hitta faktorerna som ger rutans produkt', repo: 'matteverktyg', mapp: 'fyra/' },
-    { namn: 'Pricka talet', ikon: 'pricka', kort: 'Placera tal på tallinjen och slå ditt rekord', repo: 'matteverktyg', mapp: 'pricka/' }
+    { namn: 'Pricka talet', ikon: 'pricka', kort: 'Placera tal på tallinjen och slå ditt rekord', repo: 'matteverktyg', mapp: 'pricka/' },
+    { namn: 'Sänka skepp', ikon: 'skepp', kort: 'Skjut med koordinater på varsin dator', repo: 'matteverktyg', mapp: 'skepp/' }
   ] },
   { id: 'planering', namn: 'Planering och arbetsblad', mapp: 'Planering', farg: 'orange', verktyg: [
     { namn: 'Grovplanering', kortnamn: 'Grov\u00ADplanering', ikon: 'kalender', kort: 'Arbetsområden på klassernas lektioner', repo: 'matteverktyg', mapp: 'kalender/' },
