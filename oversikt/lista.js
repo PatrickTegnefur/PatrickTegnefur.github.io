@@ -46,7 +46,8 @@ const GRUPPER = [
     { namn: 'Dragkampen', ikon: 'drag', kort: 'Negativa tal på tallinjen, två och två', repo: 'matteverktyg', mapp: 'drag/' },
     { namn: 'Bygg muren', ikon: 'mur', kort: 'Lägg bråk som blir exakt en hel', repo: 'matteverktyg', mapp: 'mur/' },
     { namn: 'Prisjakten', ikon: 'pris', kort: 'Överslag, rabatter och andelar, gissa närmast', repo: 'matteverktyg', mapp: 'pris/' },
-    { namn: 'Rekordjakten', ikon: 'rekord', kort: 'Tjugo uppgifter i huvudet mot ditt eget rekord', repo: 'matteverktyg', mapp: 'rekord/' }
+    { namn: 'Rekordjakten', ikon: 'rekord', kort: 'Tjugo uppgifter i huvudet mot ditt eget rekord', repo: 'matteverktyg', mapp: 'rekord/' },
+    { namn: 'Basketduellen', kortnamn: 'Basket\u00ADduellen', ikon: 'basket', kort: 'Räkna, skjut och hitta felet som domare', repo: 'matteverktyg', mapp: 'basket/' }
   ] },
   { id: 'planering', namn: 'Planering och arbetsblad', mapp: 'Planering', farg: 'orange', verktyg: [
     { namn: 'Grovplanering', kortnamn: 'Grov\u00ADplanering', ikon: 'kalender', kort: 'Arbetsområden på klassernas lektioner', repo: 'matteverktyg', mapp: 'kalender/' },
