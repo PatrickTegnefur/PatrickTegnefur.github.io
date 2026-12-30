@@ -35,6 +35,12 @@ const GRUPPER = [
     { namn: 'Tärning', ikon: 'tarning', kort: 'Tärning i 3D', repo: 'PPTools', mapp: 'dice/' },
     { namn: 'Miniräknare', ikon: 'raknare', kort: 'Stor för tavlan', repo: 'lararverktyg', mapp: 'miniraknare/' }
   ] },
+  { id: 'spel', namn: 'Spel', farg: 'bla', verktyg: [
+    { namn: 'Algebraloppet', kortnamn: 'Algebra\u00ADloppet', ikon: 'loppet', kort: 'Spel för två, på skärm eller utskrivet', repo: 'matteverktyg', mapp: 'algebraloppet/' },
+    { namn: 'Närmast 1000', ikon: 'narmast', kort: 'Placera tärningens siffror, för klassen eller i par', repo: 'matteverktyg', mapp: 'narmast/' },
+    { namn: 'Fyra i rad', ikon: 'fyra', kort: 'Hitta faktorerna som ger rutans produkt', repo: 'matteverktyg', mapp: 'fyra/' },
+    { namn: 'Pricka talet', ikon: 'pricka', kort: 'Placera tal på tallinjen och slå ditt rekord', repo: 'matteverktyg', mapp: 'pricka/' }
+  ] },
   { id: 'planering', namn: 'Planering och arbetsblad', mapp: 'Planering', farg: 'orange', verktyg: [
     { namn: 'Grovplanering', kortnamn: 'Grov\u00ADplanering', ikon: 'kalender', kort: 'Arbetsområden på klassernas lektioner', repo: 'matteverktyg', mapp: 'kalender/' },
     { namn: 'Planering', ikon: 'trappa', kort: 'Lärandemål och återkomster', repo: 'matteverktyg', mapp: 'planering/' },
@@ -75,7 +81,6 @@ const GRUPPER = [
     { namn: 'Balansmetoden', kortnamn: 'Balans\u00ADmetoden', ikon: 'vag', kort: 'Lös ekvationer, samma sak i båda led', repo: 'matteverktyg', mapp: 'balansmetoden/' },
     { namn: 'Balansmetoden, äldre', kortnamn: 'Balans, äldre', ikon: 'vag', kort: 'Har även tävling och lösning på papper', repo: 'algebra_balansmetoden' },
     { namn: 'Förenkla uttryck', ikon: 'uttryck', kort: 'Åtta nivåer', repo: 'forenkla_algebraiska_uttryck' },
-    { namn: 'Algebraloppet', kortnamn: 'Algebra\u00ADloppet', ikon: 'loppet', kort: 'Spel för två, på skärm eller utskrivet', repo: 'matteverktyg', mapp: 'algebraloppet/' },
     { namn: 'Talföljder och mönster', kortnamn: 'Talföljder', ikon: 'monster', kort: 'Hitta mönstret och formeln', repo: 'algebra_Monster' },
     { namn: 'Koordinatsystem', kortnamn: 'Koordinat\u00ADsystem', ikon: 'koordinat', kort: 'Punkter, koordinater och avstånd', repo: 'Koordinatsystem' },
     { namn: 'Räta linjen', ikon: 'linje', kort: 'Rita y = kx + m', repo: 'samband_rata_linjer' }

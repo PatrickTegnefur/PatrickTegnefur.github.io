@@ -52,5 +52,8 @@ const IKONER = {
   slump: '<rect class="y" x="5" y="17" width="26" height="26" rx="5"/><path d="M12 24h1M18 30h1M24 36h1"/><path class="r" style="--till: translate(2px, -3px)" d="M24 11l10-6 9 9-6 10"/>',
   hast: '<path class="y r" style="--till: rotate(10deg)" d="M9 42h9l-2-6c-5-14 1-22 8-22s13 8 8 22l-2 6h9l2-6C46 17 36 5 24 5S2 17 7 36z"/><path d="M10 24h.1M13 14h.1M24 9.500h.1M35 14h.1M38 24h.1"/>',
   loppet: '<path d="M6 42V6"/><path class="y" d="M6 8h20l-5 7 5 7H6z"/><path d="M14 42h28"/><path class="r" style="--till: translateX(4px)" d="M33 22a4.5 4.5 0 0 1 3 8c0 3 2 5 4 7H26c2-2 4-4 4-7a4.5 4.5 0 0 1 3-8z"/>',
+  narmast: '<rect class="y" x="3" y="28" width="10" height="14" rx="2"/><rect class="y" x="19" y="28" width="10" height="14" rx="2"/><rect class="y" x="35" y="28" width="10" height="14" rx="2"/><g class="r" style="--till: translateY(4px)"><rect class="y" x="16" y="5" width="16" height="16" rx="4"/><path d="M21 10h.01M27 16h.01"/></g>',
+  fyra: '<rect class="y" x="5" y="5" width="38" height="38" rx="6"/><path class="r" style="--till: scale(1.12)" stroke-width="7" d="M13 35h.01M20.500 27.500h.01M27.500 20.500h.01M35 13h.01"/><path d="M13 13h.01M35 35h.01M20.500 13h.01M35 27.500h.01"/>',
+  pricka: '<path d="M4 34h40M6 28v12M42 28v12M24 30v8"/><g class="r" style="--till: translateX(5px)"><path class="y" d="M27 24l-8-10a8 8 0 1 1 16 0z"/><path d="M27 10h.01"/></g>',
   mugg: '<path class="y" d="M10 42l3-24h22l3 24z"/><path d="M12 25h24"/><path class="r" style="--till: translateY(-4px)" d="M24 5v7M14 7l3 6M34 7l-3 6"/>'
 };
