@@ -83,6 +83,11 @@ const GRUPPER = [
     { namn: 'Geometri', ikon: 'former', kort: 'Sammanfattning åk 8', repo: 'PPTools', mapp: 'geometri26/' },
     { namn: 'Geometriska kroppar', kortnamn: 'Kroppar', ikon: 'kub', kort: '3D-figurer och begränsningsarea', repo: 'PPTools', mapp: '3dfigurer/' },
     { namn: 'Matematikfigurer', kortnamn: 'Figurer', ikon: 'figurer', kort: 'Rita figurer och kroppar till prov och bildspel', repo: 'matteverktyg', mapp: 'figurer/' }
+  ] },
+  { id: 'sannolikhet', namn: 'Sannolikhet', farg: 'orange', verktyg: [
+    { namn: 'Slumplabbet', kortnamn: 'Slump\u00ADlabbet', ikon: 'slump', kort: 'Kasta, snurra och dra kulor tusentals gånger', repo: 'matteverktyg', mapp: 'slumplabbet/' },
+    { namn: 'Hästkapplöpningen', kortnamn: 'Häst\u00ADkapp\u00ADlöpningen', ikon: 'hast', kort: 'Tolv hästar, två tärningar och alla utfall', repo: 'matteverktyg', mapp: 'slumplabbet/hastar.html' },
+    { namn: 'Monty Hall', ikon: 'mugg', kort: 'Stå kvar eller byta, med muggar eller dörrar', repo: 'matteverktyg', mapp: 'slumplabbet/muggar.html' }
   ] }
 ];
 

@@ -48,5 +48,8 @@ const IKONER = {
   linje: '<path class="y" d="M8 40L40 12v28z"/><path d="M8 4v36h36"/><path class="r" style="--till: translate(2px, -2px)" d="M4 43L42 10M34 9l8 1-1 8"/>',
   former: '<circle class="y" cx="15" cy="15" r="10"/><path class="r" style="--till: rotate(20deg)" d="M35 6l9 17H26z"/><rect class="y" x="6" y="30" width="17" height="13" rx="1"/><path d="M31 30h13l-4 13H27z"/>',
   kub: '<path class="y" d="M24 4l18 10v20L24 44 6 34V14z"/><path d="M6 14l18 10 18-10M24 24v20"/>',
-  lada: '<path d="M17 15v-4a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v4"/><rect class="y" x="5" y="15" width="38" height="26" rx="4"/><path d="M5 26h14M29 26h14"/><rect x="19" y="22" width="10" height="8" rx="2"/>'
+  lada: '<path d="M17 15v-4a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v4"/><rect class="y" x="5" y="15" width="38" height="26" rx="4"/><path d="M5 26h14M29 26h14"/><rect x="19" y="22" width="10" height="8" rx="2"/>',
+  slump: '<rect class="y" x="5" y="17" width="26" height="26" rx="5"/><path d="M12 24h1M18 30h1M24 36h1"/><path class="r" style="--till: translate(2px, -3px)" d="M24 11l10-6 9 9-6 10"/>',
+  hast: '<path class="y r" style="--till: rotate(10deg)" d="M9 42h9l-2-6c-5-14 1-22 8-22s13 8 8 22l-2 6h9l2-6C46 17 36 5 24 5S2 17 7 36z"/><path d="M10 24h.1M13 14h.1M24 9.500h.1M35 14h.1M38 24h.1"/>',
+  mugg: '<path class="y" d="M10 42l3-24h22l3 24z"/><path d="M12 25h24"/><path class="r" style="--till: translateY(-4px)" d="M24 5v7M14 7l3 6M34 7l-3 6"/>'
 };
