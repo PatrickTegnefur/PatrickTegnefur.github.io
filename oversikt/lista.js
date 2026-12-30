@@ -75,6 +75,7 @@ const GRUPPER = [
     { namn: 'Balansmetoden', kortnamn: 'Balans\u00ADmetoden', ikon: 'vag', kort: 'Lös ekvationer, samma sak i båda led', repo: 'matteverktyg', mapp: 'balansmetoden/' },
     { namn: 'Balansmetoden, äldre', kortnamn: 'Balans, äldre', ikon: 'vag', kort: 'Har även tävling och lösning på papper', repo: 'algebra_balansmetoden' },
     { namn: 'Förenkla uttryck', ikon: 'uttryck', kort: 'Åtta nivåer', repo: 'forenkla_algebraiska_uttryck' },
+    { namn: 'Algebraloppet', kortnamn: 'Algebra\u00ADloppet', ikon: 'loppet', kort: 'Spel för två, på skärm eller utskrivet', repo: 'matteverktyg', mapp: 'algebraloppet/' },
     { namn: 'Talföljder och mönster', kortnamn: 'Talföljder', ikon: 'monster', kort: 'Hitta mönstret och formeln', repo: 'algebra_Monster' },
     { namn: 'Koordinatsystem', kortnamn: 'Koordinat\u00ADsystem', ikon: 'koordinat', kort: 'Punkter, koordinater och avstånd', repo: 'Koordinatsystem' },
     { namn: 'Räta linjen', ikon: 'linje', kort: 'Rita y = kx + m', repo: 'samband_rata_linjer' }

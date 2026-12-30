@@ -51,5 +51,6 @@ const IKONER = {
   lada: '<path d="M17 15v-4a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v4"/><rect class="y" x="5" y="15" width="38" height="26" rx="4"/><path d="M5 26h14M29 26h14"/><rect x="19" y="22" width="10" height="8" rx="2"/>',
   slump: '<rect class="y" x="5" y="17" width="26" height="26" rx="5"/><path d="M12 24h1M18 30h1M24 36h1"/><path class="r" style="--till: translate(2px, -3px)" d="M24 11l10-6 9 9-6 10"/>',
   hast: '<path class="y r" style="--till: rotate(10deg)" d="M9 42h9l-2-6c-5-14 1-22 8-22s13 8 8 22l-2 6h9l2-6C46 17 36 5 24 5S2 17 7 36z"/><path d="M10 24h.1M13 14h.1M24 9.500h.1M35 14h.1M38 24h.1"/>',
+  loppet: '<path d="M6 42V6"/><path class="y" d="M6 8h20l-5 7 5 7H6z"/><path d="M14 42h28"/><path class="r" style="--till: translateX(4px)" d="M33 22a4.5 4.5 0 0 1 3 8c0 3 2 5 4 7H26c2-2 4-4 4-7a4.5 4.5 0 0 1 3-8z"/>',
   mugg: '<path class="y" d="M10 42l3-24h22l3 24z"/><path d="M12 25h24"/><path class="r" style="--till: translateY(-4px)" d="M24 5v7M14 7l3 6M34 7l-3 6"/>'
 };
