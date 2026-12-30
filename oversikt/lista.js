@@ -44,7 +44,9 @@ const GRUPPER = [
     { namn: 'Erövra ön', ikon: 'on', kort: 'Rita rektanglar och ta mest mark', repo: 'matteverktyg', mapp: 'on/' },
     { namn: 'Greedy Pig', ikon: 'gris', kort: 'Kasta eller stanna, för klassen eller två', repo: 'matteverktyg', mapp: 'gris/' },
     { namn: 'Dragkampen', ikon: 'drag', kort: 'Negativa tal på tallinjen, två och två', repo: 'matteverktyg', mapp: 'drag/' },
-    { namn: 'Bygg muren', ikon: 'mur', kort: 'Lägg bråk som blir exakt en hel', repo: 'matteverktyg', mapp: 'mur/' }
+    { namn: 'Bygg muren', ikon: 'mur', kort: 'Lägg bråk som blir exakt en hel', repo: 'matteverktyg', mapp: 'mur/' },
+    { namn: 'Prisjakten', ikon: 'pris', kort: 'Överslag, rabatter och andelar, gissa närmast', repo: 'matteverktyg', mapp: 'pris/' },
+    { namn: 'Rekordjakten', ikon: 'rekord', kort: 'Tjugo uppgifter i huvudet mot ditt eget rekord', repo: 'matteverktyg', mapp: 'rekord/' }
   ] },
   { id: 'planering', namn: 'Planering och arbetsblad', mapp: 'Planering', farg: 'orange', verktyg: [
     { namn: 'Grovplanering', kortnamn: 'Grov\u00ADplanering', ikon: 'kalender', kort: 'Arbetsområden på klassernas lektioner', repo: 'matteverktyg', mapp: 'kalender/' },
