@@ -57,6 +57,8 @@ const IKONER = {
   on: '<path d="M6 6h36v36H6z"/><path class="y" d="M6 24h18v18H6z"/><path class="r" style="--till: translate(-3px, 3px)" d="M24 6h18v12H24zM30 18v0M12 24v18M18 24v18M6 30h18M6 36h18" stroke-width="2.2"/>',
   gris: '<path class="y" d="M11 17L9 7l9 4a18 18 0 0 1 12 0l9-4-2 10a16 16 0 1 1-26 0z"/><rect class="r" style="--till: scale(1.1)" x="16" y="25" width="16" height="11" rx="5"/><path d="M21 30v1M27 30v1M17 20h.01M31 20h.01"/>',
   drag: '<path d="M4 38h40M14 34v8M34 34v8M24 32v10M4 20h40"/><path class="r y" style="--till: translateX(5px)" d="M20 12h8v16l-4 4-4-4z"/>',
+  pris: '<g class="r" style="--till: rotate(-8deg)"><path class="y" d="M5 7h17l21 21-15 15L5 22z"/><path d="M13 15h.01M21 30l9-9M21 23h.01M30 28h.01"/></g>',
+  rekord: '<circle class="y" cx="24" cy="28" r="15"/><path d="M19 5h10M24 5v8M36 15l3-3"/><path class="r" style="--till: rotate(40deg)" d="M24 28v-9"/>',
   mur: '<path d="M6 42V8h7v6h7V8h8v6h7V8h7v34z"/><path class="y" d="M6 22h20v10H6z"/><path class="r y" style="--till: translateY(-3px)" d="M26 22h16v10H26z"/><path d="M18 32v10M6 32h36"/>',
   skepp: '<path d="M7 5v37h36"/><g class="r" style="--till: translateX(5px)"><path class="y" d="M12 26h27l-5 10H17z"/><path class="y" d="M24 22V8l10 14z"/></g>',
   pricka: '<path d="M4 34h40M6 28v12M42 28v12M24 30v8"/><g class="r" style="--till: translateX(5px)"><path class="y" d="M27 24l-8-10a8 8 0 1 1 16 0z"/><path d="M27 10h.01"/></g>',
