@@ -47,7 +47,14 @@ const GRUPPER = [
     { namn: 'Bygg muren', ikon: 'mur', kort: 'Lägg bråk som blir exakt en hel', repo: 'matteverktyg', mapp: 'mur/' },
     { namn: 'Prisjakten', ikon: 'pris', kort: 'Överslag, rabatter och andelar, gissa närmast', repo: 'matteverktyg', mapp: 'pris/' },
     { namn: 'Rekordjakten', ikon: 'rekord', kort: 'Tjugo uppgifter i huvudet mot ditt eget rekord', repo: 'matteverktyg', mapp: 'rekord/' },
-    { namn: 'Basketduellen', kortnamn: 'Basket\u00ADduellen', ikon: 'basket', kort: 'Räkna, skjut och hitta felet som domare', repo: 'matteverktyg', mapp: 'basket/' }
+    { namn: 'Basketduellen', kortnamn: 'Basket\u00ADduellen', ikon: 'basket', kort: 'Räkna, skjut och hitta felet som domare', repo: 'matteverktyg', mapp: 'basket/' },
+    { namn: 'Tjugofyra', ikon: 'tjugofyraspel', kort: 'Fyra tal och fyra räknesätt blir exakt 24', repo: 'matteverktyg', mapp: 'tjugofyra/' },
+    { namn: 'Högst vinner', ikon: 'hogstspel', kort: 'Dra kort och bygg största bråket eller potensen', repo: 'matteverktyg', mapp: 'hogst/' },
+    { namn: 'Sista stenen', ikon: 'stenenspel', kort: 'Strategispel, hitta knepet som alltid vinner', repo: 'matteverktyg', mapp: 'stenen/' },
+    { namn: 'Linjeförsvaret', kortnamn: 'Linje\u00ADförsvaret', ikon: 'linjenspel', kort: 'Stoppa monster med y = kx + m', repo: 'matteverktyg', mapp: 'linjen/' },
+    { namn: 'Minigolfen', kortnamn: 'Mini\u00ADgolfen', ikon: 'golfspel', kort: 'Räkna ut vinkeln så att bollen studsar i hål', repo: 'matteverktyg', mapp: 'golf/' },
+    { namn: 'Matvagnen', ikon: 'matspel', kort: 'Recept, enheter, procent och vinst', repo: 'matteverktyg', mapp: 'mat/' },
+    { namn: 'Tågledaren', kortnamn: 'Tåg\u00ADledaren', ikon: 'tagspel', kort: 'Sträcka, tid och fart, få tågen att mötas', repo: 'matteverktyg', mapp: 'tag/' }
   ] },
   { id: 'planering', namn: 'Planering och arbetsblad', mapp: 'Planering', farg: 'orange', verktyg: [
     { namn: 'Grovplanering', kortnamn: 'Grov\u00ADplanering', ikon: 'kalender', kort: 'Arbetsområden på klassernas lektioner', repo: 'matteverktyg', mapp: 'kalender/' },
