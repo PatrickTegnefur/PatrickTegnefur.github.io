@@ -83,6 +83,7 @@ const GRUPPER = [
   ] },
   { id: 'brak', namn: 'Bråk och procent', farg: 'gul', verktyg: [
     { namn: 'Multiplikationstabellen', kortnamn: 'Gånger\u00ADtabellen', ikon: 'gangertabell', kort: 'Öva på just de tal du behöver, med knep', repo: 'matteverktyg', mapp: 'multiplikation/' },
+    { namn: 'Bråk, decimaltal och procent', kortnamn: 'Bråk och procent', ikon: 'omvandla', kort: 'Öva tills omvandlingarna sitter, med bilder', repo: 'matteverktyg', mapp: 'omvandla/' },
     { namn: 'Räkna med bråk', ikon: 'brakrakning', kort: 'De fyra räknesätten med bråk, ett steg i taget', repo: 'matteverktyg', mapp: 'brakrakning/' },
     { namn: 'Bråktavlan', ikon: 'braktavla', kort: 'Se vilka bråk som är lika stora', repo: 'matteverktyg', mapp: 'braktavla/' },
     { namn: 'Bråkbrickor', ikon: 'brickor', kort: 'Bygg, jämför och addera bråk med brickor', repo: 'matteverktyg', mapp: 'brakbrickor/' },
