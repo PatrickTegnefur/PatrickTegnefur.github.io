@@ -14,6 +14,7 @@ const IKONER = {
   tiobas: '<path class="y" d="M5 14h20v20H5z"/><path d="M15 14v20M5 24h20M31 14h5v20h-5zM31 21h5M31 27h5"/><path class="r" style="--till: translateY(-3px)" d="M41 29h4v5h-4z"/>',
   gangertabell: '<rect x="6" y="6" width="36" height="36" rx="4"/><path class="y" d="M6 10a4 4 0 0 1 4-4h20v24H6z"/><path d="M18 6v36M30 6v36M6 18h36M6 30h36"/><path class="r" style="--till: scale(1.3)" d="M36 36h.5"/>',
   omvandla: '<rect x="4" y="17" width="40" height="14" rx="3"/><path class="y" d="M4 20a3 3 0 0 1 3-3h17v14H7a3 3 0 0 1-3-3z"/><path d="M14 17v14M34 17v14"/><path class="r" style="--till: translateX(10px)" d="M20 5h8l-4 6zM20 43h8l-4-6z"/>',
+  huvudrakning: '<path d="M4 34h40"/><path class="y" d="M7 34C12 18 24 18 29 34z"/><path class="r" style="--till: translateX(3px)" d="M29 34c3-9 9-9 12 0"/><path d="M18 6v8M14 10h8M31 12h7"/><path d="M7 34v5M29 34v5M41 34v5"/>',
   brakrakning: '<rect class="y" x="5" y="7" width="15" height="34" rx="4"/><path d="M5 24h15M12.5 12.5v6M12.5 29.5v6"/><path class="r" style="--till: scale(1.2)" d="M34 16v16M26 24h16"/>',
   braktavla: '<path class="y" d="M5 20h19v9H5z"/><rect x="5" y="8" width="38" height="32" rx="3"/><path d="M5 20h38M5 29h38M24 20v9M14.5 29v11M24 29v11M33.5 29v11"/><path class="r" style="--till: translateX(3px)" d="M20 14h8"/>',
   brickor: '<rect x="5" y="9" width="38" height="11" rx="3"/><rect class="y" x="5" y="27" width="19" height="11" rx="3"/><rect class="r" style="--till: translateX(-3px)" x="30" y="27" width="13" height="11" rx="3"/>',
