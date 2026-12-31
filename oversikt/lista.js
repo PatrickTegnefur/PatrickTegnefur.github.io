@@ -83,6 +83,7 @@ const GRUPPER = [
     { namn: 'Prioriteringsregler', kortnamn: 'Prioriterings\u00ADregler', ikon: 'ordning', kort: 'Föregångaren, har även bråk och negativa tal', repo: 'Prioriteringsregler' }
   ] },
   { id: 'brak', namn: 'Bråk och procent', farg: 'gul', verktyg: [
+    { namn: 'Räkna med bråk', ikon: 'brakrakning', kort: 'De fyra räknesätten med bråk, ett steg i taget', repo: 'matteverktyg', mapp: 'brakrakning/' },
     { namn: 'Bråktavlan', ikon: 'braktavla', kort: 'Se vilka bråk som är lika stora', repo: 'matteverktyg', mapp: 'braktavla/' },
     { namn: 'Bråkbrickor', ikon: 'brickor', kort: 'Bygg, jämför och addera bråk med brickor', repo: 'matteverktyg', mapp: 'brakbrickor/' },
     { namn: 'Bråkjämföraren', kortnamn: 'Bråk\u00ADjämföraren', ikon: 'jamfor', kort: 'Strategier för att jämföra bråk', repo: 'jamfora-brak' },
