@@ -78,11 +78,11 @@ const GRUPPER = [
     { namn: 'Laddade kulor, gånger', kortnamn: 'Kulor, gånger', ikon: 'kulorg', kort: 'Multiplikation med negativa tal', repo: 'PPTools', mapp: 'laddningsmodell/multiplikationdivision/' },
     { namn: 'Trippmätaren', kortnamn: 'Tripp\u00ADmätaren', ikon: 'matare', kort: 'Gånger och delat med 10, 100 och 1 000', repo: 'matteverktyg', mapp: 'trippmatare/' },
     { namn: 'Tiobasmaterial', kortnamn: 'Tiobas\u00ADmaterial', ikon: 'tiobas', kort: 'Bygg tal med block, växla tio mot en', repo: 'matteverktyg', mapp: 'tiobas/' },
-    { namn: 'Multiplikationsruta', kortnamn: 'Gångerrutan', ikon: 'rutnat', kort: 'Träna gångertabellen', repo: 'PPTools', mapp: 'multiply/' },
     { namn: 'Räkneregler', ikon: 'regler', kort: 'Välj vad som ska räknas först, även med x', repo: 'matteverktyg', mapp: 'rakneregler/' },
     { namn: 'Prioriteringsregler', kortnamn: 'Prioriterings\u00ADregler', ikon: 'ordning', kort: 'Föregångaren, har även bråk och negativa tal', repo: 'Prioriteringsregler' }
   ] },
   { id: 'brak', namn: 'Bråk och procent', farg: 'gul', verktyg: [
+    { namn: 'Multiplikationstabellen', kortnamn: 'Gånger\u00ADtabellen', ikon: 'gangertabell', kort: 'Öva på just de tal du behöver, med knep', repo: 'matteverktyg', mapp: 'multiplikation/' },
     { namn: 'Räkna med bråk', ikon: 'brakrakning', kort: 'De fyra räknesätten med bråk, ett steg i taget', repo: 'matteverktyg', mapp: 'brakrakning/' },
     { namn: 'Bråktavlan', ikon: 'braktavla', kort: 'Se vilka bråk som är lika stora', repo: 'matteverktyg', mapp: 'braktavla/' },
     { namn: 'Bråkbrickor', ikon: 'brickor', kort: 'Bygg, jämför och addera bråk med brickor', repo: 'matteverktyg', mapp: 'brakbrickor/' },
@@ -121,6 +121,7 @@ const ALDRE = [
   { namn: 'Klasstimer', repo: 'PPTools', mapp: 'timetimer/', ersatt: 'Klasstimer i Lärarverktyg' },
   { namn: 'Bråktavla', repo: 'PPTools', mapp: 'brickwall/', ersatt: 'Bråktavlan i Matteverktyg' },
   { namn: 'Bråkbrickor', repo: 'PPTools', mapp: 'fractiles/', ersatt: 'Bråkbrickor i Matteverktyg' },
+  { namn: 'Multiplikationsruta', repo: 'PPTools', mapp: 'multiply/', ersatt: 'Multiplikationstabellen i Matteverktyg' },
   { namn: 'Rita figurer', repo: 'PPTools', mapp: 'ritafigurer/2dfigurer/', ersatt: 'Matematikfigurer i Matteverktyg' },
   { namn: 'Rita sammansatta figurer', repo: 'PPTools', mapp: 'ritafigurer/sammansatta2d/', ersatt: 'Matematikfigurer i Matteverktyg' },
   { namn: 'Rita sammansatta kroppar', repo: 'PPTools', mapp: 'ritafigurer/sammansatta3d/', ersatt: 'Matematikfigurer i Matteverktyg' },
