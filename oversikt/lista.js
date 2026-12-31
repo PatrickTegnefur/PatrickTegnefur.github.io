@@ -79,6 +79,10 @@ const GRUPPER = [
     { namn: 'Trippmätaren', kortnamn: 'Tripp\u00ADmätaren', ikon: 'matare', kort: 'Gånger och delat med 10, 100 och 1 000', repo: 'matteverktyg', mapp: 'trippmatare/' },
     { namn: 'Tiobasmaterial', kortnamn: 'Tiobas\u00ADmaterial', ikon: 'tiobas', kort: 'Bygg tal med block, växla tio mot en', repo: 'matteverktyg', mapp: 'tiobas/' },
     { namn: 'Räkneregler', ikon: 'regler', kort: 'Välj vad som ska räknas först, även med x', repo: 'matteverktyg', mapp: 'rakneregler/' },
+    { namn: 'Huvudräkning', kortnamn: 'Huvud\u00ADräkning', ikon: 'huvudrakning', kort: 'Addition och subtraktion tills det sitter, med knep', repo: 'matteverktyg', mapp: 'huvudrakning/' },
+    { namn: 'Kvadrater och rötter', ikon: 'kvadrater', kort: 'Från 1² till 15², rötter och decimaltal', repo: 'matteverktyg', mapp: 'kvadrater/' },
+    { namn: 'Delbarhet och primtal', kortnamn: 'Delbarhet', ikon: 'delbarhet', kort: 'Regler, primtal och gemensam nämnare', repo: 'matteverktyg', mapp: 'delbarhet/' },
+    { namn: 'Enheter', ikon: 'enheter', kort: 'Längd, massa, volym, tid, fart och area', repo: 'matteverktyg', mapp: 'enheter/' },
     { namn: 'Prioriteringsregler', kortnamn: 'Prioriterings\u00ADregler', ikon: 'ordning', kort: 'Föregångaren, har även bråk och negativa tal', repo: 'Prioriteringsregler' }
   ] },
   { id: 'brak', namn: 'Bråk och procent', farg: 'gul', verktyg: [
